@@ -1,20 +1,5 @@
 [
   {
-    "title": "Memória de Rapariga",
-    "start": "2026-12-01T21:30:00",
-    "url": "https://www.teatroaveirense.pt/pt/evento/memoria-de-rapariga/",
-    "source": "teatro",
-    "extendedProps": {
-      "umbrella": "Os Filmes das Nossas Terças",
-      "image": "https://www.teatroaveirense.pt/imagens/eventos/memoria-de-rapariga-os-filmes-das-nossas-tercas_img6b058e343fde8.jpg",
-      "source": "teatro",
-      "description": "Um filme de Judith Godrèche.",
-      "category": "Cinema",
-      "category_normalized": "cinema",
-      "display_time": "21:30"
-    }
-  },
-  {
     "title": "Axiom Casino",
     "start": "2026-12-03T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/axiom-casino/",
@@ -151,7 +136,7 @@
   },
   {
     "title": "Espaço público: uma casa para todos",
-    "start": "2026-12-10T18:00:00",
+    "start": "2026-12-10",
     "url": "https://www.teatroaveirense.pt/pt/evento/espaco-publico-uma-casa-para-todos/",
     "source": "teatro",
     "extendedProps": {
@@ -161,7 +146,7 @@
       "description": "Conversa no âmbito do ciclo O Problema da Habitação, com Paula del Rio (arquiteta)",
       "category": "Conversa",
       "category_normalized": "outros",
-      "display_time": "18:00"
+      "display_time": "Todo o dia"
     }
   },
   {
@@ -181,7 +166,7 @@
   },
   {
     "title": "Flamingo",
-    "start": "2026-12-11",
+    "start": "2026-12-11T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/flamingo/",
     "source": "teatro",
     "extendedProps": {
@@ -191,7 +176,7 @@
       "description": "Um espetáculo de dança onde a natureza ganha voz.",
       "category": "Dança",
       "category_normalized": "dança",
-      "display_time": "Todo o dia"
+      "display_time": "21:30"
     }
   },
   {
@@ -226,7 +211,7 @@
   },
   {
     "title": "Os Indesejáveis",
-    "start": "2026-12-15T21:30:00",
+    "start": "2026-12-15",
     "url": "https://www.teatroaveirense.pt/pt/evento/os-indesejaveis/",
     "source": "teatro",
     "extendedProps": {
@@ -236,7 +221,7 @@
       "description": "Um filme de Lady Ly",
       "category": "Cinema",
       "category_normalized": "cinema",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
@@ -345,6 +330,81 @@
     }
   },
   {
+    "title": "Quando menos se espera",
+    "start": "2027-03-23T21:30:00",
+    "url": "https://www.teatroaveirense.pt/pt/evento/quando-menos-se-espera/",
+    "source": "teatro",
+    "extendedProps": {
+      "umbrella": "Miguel Falabella",
+      "image": "https://www.teatroaveirense.pt/imagens/eventos/quando-menos-se-espera-miguel-falabella_img6b104031eef80.jpg",
+      "source": "teatro",
+      "description": "Quando menos se espera... tudo pode acontecer! Este é o ponto de partida para uma das maiores comédias dos próximos tempos!",
+      "category": "Teatro",
+      "category_normalized": "teatro",
+      "display_time": "21:30"
+    }
+  },
+  {
+    "title": "Quando menos se espera",
+    "start": "2027-03-24T21:30:00",
+    "url": "https://www.teatroaveirense.pt/pt/evento/quando-menos-se-espera/",
+    "source": "teatro",
+    "extendedProps": {
+      "umbrella": "Miguel Falabella",
+      "image": "https://www.teatroaveirense.pt/imagens/eventos/quando-menos-se-espera-miguel-falabella_img6b104031eef80.jpg",
+      "source": "teatro",
+      "description": "Quando menos se espera... tudo pode acontecer! Este é o ponto de partida para uma das maiores comédias dos próximos tempos!",
+      "category": "Teatro",
+      "category_normalized": "teatro",
+      "display_time": "21:30"
+    }
+  },
+  {
+    "title": "Quando menos se espera",
+    "start": "2027-03-25T21:30:00",
+    "url": "https://www.teatroaveirense.pt/pt/evento/quando-menos-se-espera/",
+    "source": "teatro",
+    "extendedProps": {
+      "umbrella": "Miguel Falabella",
+      "image": "https://www.teatroaveirense.pt/imagens/eventos/quando-menos-se-espera-miguel-falabella_img6b104031eef80.jpg",
+      "source": "teatro",
+      "description": "Quando menos se espera... tudo pode acontecer! Este é o ponto de partida para uma das maiores comédias dos próximos tempos!",
+      "category": "Teatro",
+      "category_normalized": "teatro",
+      "display_time": "21:30"
+    }
+  },
+  {
+    "title": "Quando menos se espera",
+    "start": "2027-03-26T21:30:00",
+    "url": "https://www.teatroaveirense.pt/pt/evento/quando-menos-se-espera/",
+    "source": "teatro",
+    "extendedProps": {
+      "umbrella": "Miguel Falabella",
+      "image": "https://www.teatroaveirense.pt/imagens/eventos/quando-menos-se-espera-miguel-falabella_img6b104031eef80.jpg",
+      "source": "teatro",
+      "description": "Quando menos se espera... tudo pode acontecer! Este é o ponto de partida para uma das maiores comédias dos próximos tempos!",
+      "category": "Teatro",
+      "category_normalized": "teatro",
+      "display_time": "21:30"
+    }
+  },
+  {
+    "title": "Wim Mertens",
+    "start": "2027-04-04T21:30:00",
+    "url": "https://www.teatroaveirense.pt/pt/evento/wim-mertens/",
+    "source": "teatro",
+    "extendedProps": {
+      "umbrella": "Solo Piano Tour",
+      "image": "https://www.teatroaveirense.pt/imagens/eventos/wim-mertens-solo-piano-tour_img6b103d2b71ef2.jpg",
+      "source": "teatro",
+      "description": "Wim Mertens regressa aos palcos com uma nova digressão a solo, num espetáculo intimista em que o piano e a voz assumem todo o protagonismo.",
+      "category": "Música",
+      "category_normalized": "música",
+      "display_time": "21:30"
+    }
+  },
+  {
     "title": "Benjamin Clementine",
     "start": "2027-04-28T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/benjamin-clementine/",
@@ -361,7 +421,7 @@
   },
   {
     "title": "Os Novos Sogros do Pior",
-    "start": "2026-12-01",
+    "start": "2026-12-02",
     "url": "https://cinecartaz.publico.pt/filme/novos-sogros-pior-416192",
     "source": "cinema",
     "extendedProps": {
@@ -374,7 +434,7 @@
   },
   {
     "title": "Os Novos Sogros do Pior",
-    "start": "2026-12-02",
+    "start": "2026-12-03",
     "url": "https://cinecartaz.publico.pt/filme/novos-sogros-pior-416192",
     "source": "cinema",
     "extendedProps": {
@@ -386,8 +446,86 @@
     }
   },
   {
-    "title": "Conversa Açorda",
-    "start": "2026-12-01",
+    "title": "Os Novos Sogros do Pior",
+    "start": "2026-12-04",
+    "url": "https://cinecartaz.publico.pt/filme/novos-sogros-pior-416192",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824920?tp=KM",
+      "display_time": "13:20, 16:00, 18:30, 21:00, 23:30",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Os Novos Sogros do Pior",
+    "start": "2026-12-05",
+    "url": "https://cinecartaz.publico.pt/filme/novos-sogros-pior-416192",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824920?tp=KM",
+      "display_time": "13:20, 16:00, 18:30, 21:00, 23:30",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Os Novos Sogros do Pior",
+    "start": "2026-12-06",
+    "url": "https://cinecartaz.publico.pt/filme/novos-sogros-pior-416192",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824920?tp=KM",
+      "display_time": "13:20, 16:00, 18:30, 21:00, 23:30",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Os Novos Sogros do Pior",
+    "start": "2026-12-07",
+    "url": "https://cinecartaz.publico.pt/filme/novos-sogros-pior-416192",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824920?tp=KM",
+      "display_time": "13:20, 16:00, 18:30, 21:00, 23:30",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Os Novos Sogros do Pior",
+    "start": "2026-12-08",
+    "url": "https://cinecartaz.publico.pt/filme/novos-sogros-pior-416192",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824920?tp=KM",
+      "display_time": "13:20, 16:00, 18:30, 21:00, 23:30",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Os Novos Sogros do Pior",
+    "start": "2026-12-09",
+    "url": "https://cinecartaz.publico.pt/filme/novos-sogros-pior-416192",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824920?tp=KM",
+      "display_time": "13:20, 16:00, 18:30, 21:00, 23:30",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Conversa - Açorda",
+    "start": "2026-12-05",
     "url": "https://cinecartaz.publico.pt/filme/conversa-acorda-416188",
     "source": "cinema",
     "extendedProps": {
@@ -399,7 +537,46 @@
     }
   },
   {
-    "title": "Conversa Açorda",
+    "title": "Conversa - Açorda",
+    "start": "2026-12-06",
+    "url": "https://cinecartaz.publico.pt/filme/conversa-acorda-416188",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824796?tp=KM",
+      "display_time": "18:50, 21:20, 23:50",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Conversa - Açorda",
+    "start": "2026-12-07",
+    "url": "https://cinecartaz.publico.pt/filme/conversa-acorda-416188",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824796?tp=KM",
+      "display_time": "18:50, 21:20, 23:50",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Conversa - Açorda",
+    "start": "2026-12-08",
+    "url": "https://cinecartaz.publico.pt/filme/conversa-acorda-416188",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824796?tp=KM",
+      "display_time": "18:50, 21:20, 23:50",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Conversa - Açorda",
     "start": "2026-12-02",
     "url": "https://cinecartaz.publico.pt/filme/conversa-acorda-416188",
     "source": "cinema",
@@ -412,7 +589,46 @@
     }
   },
   {
-    "title": "HEXE: O Reino da Magia",
+    "title": "Conversa - Açorda",
+    "start": "2026-12-03",
+    "url": "https://cinecartaz.publico.pt/filme/conversa-acorda-416188",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824796?tp=KM",
+      "display_time": "14:00, 16:30, 18:50, 21:20, 23:50",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Conversa - Açorda",
+    "start": "2026-12-04",
+    "url": "https://cinecartaz.publico.pt/filme/conversa-acorda-416188",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824796?tp=KM",
+      "display_time": "14:00, 16:30, 18:50, 21:20, 23:50",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Conversa - Açorda",
+    "start": "2026-12-09",
+    "url": "https://cinecartaz.publico.pt/filme/conversa-acorda-416188",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824796?tp=KM",
+      "display_time": "14:00, 16:30, 18:50, 21:20, 23:50",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Hexe - O Reino da Magia",
     "start": "2026-12-02",
     "url": "https://cinecartaz.publico.pt/filme/hexe-reino-magia-416189",
     "source": "cinema",
@@ -425,8 +641,60 @@
     }
   },
   {
-    "title": "HEXE: O Reino da Magia",
-    "start": "2026-12-01",
+    "title": "Hexe - O Reino da Magia",
+    "start": "2026-12-03",
+    "url": "https://cinecartaz.publico.pt/filme/hexe-reino-magia-416189",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824797?tp=KM",
+      "display_time": "13:30, 16:15, 19:00 (VP ATMOS) | 14:10, 17:00 (3D VP)",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Hexe - O Reino da Magia",
+    "start": "2026-12-04",
+    "url": "https://cinecartaz.publico.pt/filme/hexe-reino-magia-416189",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824797?tp=KM",
+      "display_time": "13:30, 16:15, 19:00 (VP ATMOS) | 14:10, 17:00 (3D VP)",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Hexe - O Reino da Magia",
+    "start": "2026-12-07",
+    "url": "https://cinecartaz.publico.pt/filme/hexe-reino-magia-416189",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824797?tp=KM",
+      "display_time": "13:30, 16:15, 19:00 (VP ATMOS) | 14:10, 17:00 (3D VP)",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Hexe - O Reino da Magia",
+    "start": "2026-12-09",
+    "url": "https://cinecartaz.publico.pt/filme/hexe-reino-magia-416189",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824797?tp=KM",
+      "display_time": "13:30, 16:15, 19:00 (VP ATMOS) | 14:10, 17:00 (3D VP)",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Hexe - O Reino da Magia",
+    "start": "2026-12-08",
     "url": "https://cinecartaz.publico.pt/filme/hexe-reino-magia-416189",
     "source": "cinema",
     "extendedProps": {
@@ -438,8 +706,34 @@
     }
   },
   {
+    "title": "Hexe - O Reino da Magia",
+    "start": "2026-12-05",
+    "url": "https://cinecartaz.publico.pt/filme/hexe-reino-magia-416189",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824797?tp=KM",
+      "display_time": "10:40, 13:30, 16:15, 19:00 (VP ATMOS) | 14:10, 17:00 (3D VP)",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Hexe - O Reino da Magia",
+    "start": "2026-12-06",
+    "url": "https://cinecartaz.publico.pt/filme/hexe-reino-magia-416189",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824797?tp=KM",
+      "display_time": "10:40, 13:30, 16:15, 19:00 (VP ATMOS) | 14:10, 17:00 (3D VP)",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
     "title": "The Hunger Games: Amanhecer na Ceifa",
-    "start": "2026-12-01",
+    "start": "2026-12-02",
     "url": "https://cinecartaz.publico.pt/filme/the-hunger-games-amanhecer-ceifa-416111",
     "source": "cinema",
     "extendedProps": {
@@ -452,7 +746,85 @@
   },
   {
     "title": "The Hunger Games: Amanhecer na Ceifa",
-    "start": "2026-12-02",
+    "start": "2026-12-03",
+    "url": "https://cinecartaz.publico.pt/filme/the-hunger-games-amanhecer-ceifa-416111",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824766?tp=KM",
+      "display_time": "13:10, 16:50, 20:15, 23:40",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "The Hunger Games: Amanhecer na Ceifa",
+    "start": "2026-12-04",
+    "url": "https://cinecartaz.publico.pt/filme/the-hunger-games-amanhecer-ceifa-416111",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824766?tp=KM",
+      "display_time": "13:10, 16:50, 20:15, 23:40",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "The Hunger Games: Amanhecer na Ceifa",
+    "start": "2026-12-05",
+    "url": "https://cinecartaz.publico.pt/filme/the-hunger-games-amanhecer-ceifa-416111",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824766?tp=KM",
+      "display_time": "13:10, 16:50, 20:15, 23:40",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "The Hunger Games: Amanhecer na Ceifa",
+    "start": "2026-12-06",
+    "url": "https://cinecartaz.publico.pt/filme/the-hunger-games-amanhecer-ceifa-416111",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824766?tp=KM",
+      "display_time": "13:10, 16:50, 20:15, 23:40",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "The Hunger Games: Amanhecer na Ceifa",
+    "start": "2026-12-07",
+    "url": "https://cinecartaz.publico.pt/filme/the-hunger-games-amanhecer-ceifa-416111",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824766?tp=KM",
+      "display_time": "13:10, 16:50, 20:15, 23:40",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "The Hunger Games: Amanhecer na Ceifa",
+    "start": "2026-12-08",
+    "url": "https://cinecartaz.publico.pt/filme/the-hunger-games-amanhecer-ceifa-416111",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824766?tp=KM",
+      "display_time": "13:10, 16:50, 20:15, 23:40",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "The Hunger Games: Amanhecer na Ceifa",
+    "start": "2026-12-09",
     "url": "https://cinecartaz.publico.pt/filme/the-hunger-games-amanhecer-ceifa-416111",
     "source": "cinema",
     "extendedProps": {
@@ -478,7 +850,85 @@
   },
   {
     "title": "Viana - A Lenda dos Corações de Ouro",
-    "start": "2026-12-01",
+    "start": "2026-12-03",
+    "url": "https://cinecartaz.publico.pt/filme/viana-lenda-coracoes-ouro-416112",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824396?tp=KM",
+      "display_time": "13:50, 16:40, 19:30 (VP)",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Viana - A Lenda dos Corações de Ouro",
+    "start": "2026-12-04",
+    "url": "https://cinecartaz.publico.pt/filme/viana-lenda-coracoes-ouro-416112",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824396?tp=KM",
+      "display_time": "13:50, 16:40, 19:30 (VP)",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Viana - A Lenda dos Corações de Ouro",
+    "start": "2026-12-07",
+    "url": "https://cinecartaz.publico.pt/filme/viana-lenda-coracoes-ouro-416112",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824396?tp=KM",
+      "display_time": "13:50, 16:40, 19:30 (VP)",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Viana - A Lenda dos Corações de Ouro",
+    "start": "2026-12-09",
+    "url": "https://cinecartaz.publico.pt/filme/viana-lenda-coracoes-ouro-416112",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824396?tp=KM",
+      "display_time": "13:50, 16:40, 19:30 (VP)",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Viana - A Lenda dos Corações de Ouro",
+    "start": "2026-12-05",
+    "url": "https://cinecartaz.publico.pt/filme/viana-lenda-coracoes-ouro-416112",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824396?tp=KM",
+      "display_time": "10:50, 13:50, 16:40, 19:30 (VP)",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Viana - A Lenda dos Corações de Ouro",
+    "start": "2026-12-06",
+    "url": "https://cinecartaz.publico.pt/filme/viana-lenda-coracoes-ouro-416112",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824396?tp=KM",
+      "display_time": "10:50, 13:50, 16:40, 19:30 (VP)",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Viana - A Lenda dos Corações de Ouro",
+    "start": "2026-12-08",
     "url": "https://cinecartaz.publico.pt/filme/viana-lenda-coracoes-ouro-416112",
     "source": "cinema",
     "extendedProps": {
@@ -491,7 +941,7 @@
   },
   {
     "title": "You Can See Everything",
-    "start": "2026-12-01",
+    "start": "2026-12-02",
     "url": "https://cinecartaz.publico.pt/filme/you-can-see-everything-416132",
     "source": "cinema",
     "extendedProps": {
@@ -504,7 +954,85 @@
   },
   {
     "title": "You Can See Everything",
-    "start": "2026-12-02",
+    "start": "2026-12-03",
+    "url": "https://cinecartaz.publico.pt/filme/you-can-see-everything-416132",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824463?tp=KM",
+      "display_time": "21:45",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "You Can See Everything",
+    "start": "2026-12-04",
+    "url": "https://cinecartaz.publico.pt/filme/you-can-see-everything-416132",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824463?tp=KM",
+      "display_time": "21:45",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "You Can See Everything",
+    "start": "2026-12-05",
+    "url": "https://cinecartaz.publico.pt/filme/you-can-see-everything-416132",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824463?tp=KM",
+      "display_time": "21:45",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "You Can See Everything",
+    "start": "2026-12-06",
+    "url": "https://cinecartaz.publico.pt/filme/you-can-see-everything-416132",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824463?tp=KM",
+      "display_time": "21:45",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "You Can See Everything",
+    "start": "2026-12-07",
+    "url": "https://cinecartaz.publico.pt/filme/you-can-see-everything-416132",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824463?tp=KM",
+      "display_time": "21:45",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "You Can See Everything",
+    "start": "2026-12-08",
+    "url": "https://cinecartaz.publico.pt/filme/you-can-see-everything-416132",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824463?tp=KM",
+      "display_time": "21:45",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "You Can See Everything",
+    "start": "2026-12-09",
     "url": "https://cinecartaz.publico.pt/filme/you-can-see-everything-416132",
     "source": "cinema",
     "extendedProps": {
@@ -530,7 +1058,85 @@
   },
   {
     "title": "Ebenezer - Um Conto de Natal",
-    "start": "2026-12-01",
+    "start": "2026-12-03",
+    "url": "https://cinecartaz.publico.pt/filme/ebenezer-conto-natal-416105",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824568?tp=KM",
+      "display_time": "20:30, 23:15 (ATMOS)",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Ebenezer - Um Conto de Natal",
+    "start": "2026-12-04",
+    "url": "https://cinecartaz.publico.pt/filme/ebenezer-conto-natal-416105",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824568?tp=KM",
+      "display_time": "20:30, 23:15 (ATMOS)",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Ebenezer - Um Conto de Natal",
+    "start": "2026-12-05",
+    "url": "https://cinecartaz.publico.pt/filme/ebenezer-conto-natal-416105",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824568?tp=KM",
+      "display_time": "20:30, 23:15 (ATMOS)",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Ebenezer - Um Conto de Natal",
+    "start": "2026-12-06",
+    "url": "https://cinecartaz.publico.pt/filme/ebenezer-conto-natal-416105",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824568?tp=KM",
+      "display_time": "20:30, 23:15 (ATMOS)",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Ebenezer - Um Conto de Natal",
+    "start": "2026-12-07",
+    "url": "https://cinecartaz.publico.pt/filme/ebenezer-conto-natal-416105",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824568?tp=KM",
+      "display_time": "20:30, 23:15 (ATMOS)",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Ebenezer - Um Conto de Natal",
+    "start": "2026-12-09",
+    "url": "https://cinecartaz.publico.pt/filme/ebenezer-conto-natal-416105",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824568?tp=KM",
+      "display_time": "20:30, 23:15 (ATMOS)",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Ebenezer - Um Conto de Natal",
+    "start": "2026-12-08",
     "url": "https://cinecartaz.publico.pt/filme/ebenezer-conto-natal-416105",
     "source": "cinema",
     "extendedProps": {
@@ -542,21 +1148,8 @@
     }
   },
   {
-    "title": "O Gato do Chapéu",
-    "start": "2026-12-01",
-    "url": "https://cinecartaz.publico.pt/filme/gato-chapeu-416062",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824550?tp=KM",
-      "display_time": "11:00, 13:00, 15:45 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
     "title": "A Bola Negra",
-    "start": "2026-12-01",
+    "start": "2026-12-02",
     "url": "https://cinecartaz.publico.pt/filme/bola-negra-416056",
     "source": "cinema",
     "extendedProps": {
@@ -569,7 +1162,85 @@
   },
   {
     "title": "A Bola Negra",
-    "start": "2026-12-02",
+    "start": "2026-12-03",
+    "url": "https://cinecartaz.publico.pt/filme/bola-negra-416056",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824425?tp=KM",
+      "display_time": "22:20",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "A Bola Negra",
+    "start": "2026-12-04",
+    "url": "https://cinecartaz.publico.pt/filme/bola-negra-416056",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824425?tp=KM",
+      "display_time": "22:20",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "A Bola Negra",
+    "start": "2026-12-05",
+    "url": "https://cinecartaz.publico.pt/filme/bola-negra-416056",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824425?tp=KM",
+      "display_time": "22:20",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "A Bola Negra",
+    "start": "2026-12-06",
+    "url": "https://cinecartaz.publico.pt/filme/bola-negra-416056",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824425?tp=KM",
+      "display_time": "22:20",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "A Bola Negra",
+    "start": "2026-12-07",
+    "url": "https://cinecartaz.publico.pt/filme/bola-negra-416056",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824425?tp=KM",
+      "display_time": "22:20",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "A Bola Negra",
+    "start": "2026-12-08",
+    "url": "https://cinecartaz.publico.pt/filme/bola-negra-416056",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824425?tp=KM",
+      "display_time": "22:20",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "A Bola Negra",
+    "start": "2026-12-09",
     "url": "https://cinecartaz.publico.pt/filme/bola-negra-416056",
     "source": "cinema",
     "extendedProps": {
