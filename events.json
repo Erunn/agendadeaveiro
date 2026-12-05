@@ -1,20 +1,5 @@
 [
   {
-    "title": "Axiom Casino",
-    "start": "2026-12-04T21:30:00",
-    "url": "https://www.teatroaveirense.pt/pt/evento/axiom-casino/",
-    "source": "teatro",
-    "extendedProps": {
-      "umbrella": "Jonathan Uliel Saldanha",
-      "image": "https://www.teatroaveirense.pt/imagens/eventos/axiom-casino-jonathan-uliel-saldanha_img6a7d9c413baab.jpg",
-      "source": "teatro",
-      "description": "Uma peça para dois intérpretes situada no interior de uma máquina-casino onde cada gesto é lido e controlado.",
-      "category": "Dança",
-      "category_normalized": "dança",
-      "display_time": "21:30"
-    }
-  },
-  {
     "title": "Fabulando no Escuro",
     "start": "2026-12-05T17:00:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/fabulando-no-escuro/",
@@ -181,7 +166,7 @@
   },
   {
     "title": "Os Indesejáveis",
-    "start": "2026-12-15",
+    "start": "2026-12-15T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/os-indesejaveis/",
     "source": "teatro",
     "extendedProps": {
@@ -191,7 +176,7 @@
       "description": "Um filme de Lady Ly",
       "category": "Cinema",
       "category_normalized": "cinema",
-      "display_time": "Todo o dia"
+      "display_time": "21:30"
     }
   },
   {
