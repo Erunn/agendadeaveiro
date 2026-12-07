@@ -1,20 +1,5 @@
 [
   {
-    "title": "en.tre.nar.ra.ti.vas [ESTREIA]",
-    "start": "2026-12-06T17:30:00",
-    "url": "https://www.teatroaveirense.pt/pt/evento/en-tre-nar-ra-ti-vas-estreia/",
-    "source": "teatro",
-    "extendedProps": {
-      "umbrella": "Red Cloud Teatro de Marionetas",
-      "image": "https://www.teatroaveirense.pt/imagens/eventos/en-tre-nar-ra-ti-vas-estreia-red-cloud-teatro-de-marionetas_img6a7d9e67c32e4.jpg",
-      "source": "teatro",
-      "description": "A Red Cloud Teatro de Marionetas regressa com uma fabulação crítica, teatro documental e ficcional.",
-      "category": "Teatro de Marionetas",
-      "category_normalized": "teatro",
-      "display_time": "17:30"
-    }
-  },
-  {
     "title": "As mais belas coisas do mundo",
     "start": "2026-12-08T16:00:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/as-mais-belas-coisas-do-mundo/",
@@ -91,7 +76,7 @@
   },
   {
     "title": "Flamingo",
-    "start": "2026-12-11",
+    "start": "2026-12-11T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/flamingo/",
     "source": "teatro",
     "extendedProps": {
@@ -101,7 +86,7 @@
       "description": "Um espetáculo de dança onde a natureza ganha voz.",
       "category": "Dança",
       "category_normalized": "dança",
-      "display_time": "Todo o dia"
+      "display_time": "21:30"
     }
   },
   {
@@ -181,7 +166,7 @@
   },
   {
     "title": "The Loneliest Man in Town",
-    "start": "2026-12-22T21:30:00",
+    "start": "2026-12-22",
     "url": "https://www.teatroaveirense.pt/pt/evento/the-loneliest-man-in-town/",
     "source": "teatro",
     "extendedProps": {
@@ -191,7 +176,7 @@
       "description": "Um filme de Tizza Covi e Rainer Frimmel",
       "category": "Cinema",
       "category_normalized": "cinema",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
@@ -345,156 +330,6 @@
     }
   },
   {
-    "title": "LEME 2026",
-    "start": "2026-12-03T17:30:00",
-    "url": "https://www.23milhas.pt/evento/leme-2026/",
-    "source": "23milhas",
-    "extendedProps": {
-      "umbrella": "Festival de Circo Contemporâne...",
-      "image": "https://img.bndlyr.com/nkqfjskujo/_assets/23milhas-leme_2026-site.jpg?fit=fill&w=1400",
-      "source": "23milhas",
-      "description": "",
-      "category": "Circo Contemporâneo",
-      "category_normalized": "outros",
-      "display_time": "17:30"
-    }
-  },
-  {
-    "title": "Homúnculo",
-    "start": "2026-12-03T19:00:00",
-    "url": "https://www.23milhas.pt/evento/leme-2026-homunculo/",
-    "source": "23milhas",
-    "extendedProps": {
-      "umbrella": "Homens dos copos - George Swat...",
-      "image": "https://img.bndlyr.com/nkqfjskujo/_assets/23milhas-leme_2026-site_homunculo.jpg?fit=fill&w=1400",
-      "source": "23milhas",
-      "description": "",
-      "category": "Circo Contemporâneo",
-      "category_normalized": "outros",
-      "display_time": "19:00"
-    }
-  },
-  {
-    "title": "Sinapse Colapse",
-    "start": "2026-12-03T20:15:00",
-    "url": "https://www.23milhas.pt/evento/leme-2026-sinapse-colapse/",
-    "source": "23milhas",
-    "extendedProps": {
-      "umbrella": "Cia. Meio Circo [PT]",
-      "image": "https://img.bndlyr.com/nkqfjskujo/_assets/23milhas-leme_2026-site_sinpapsecolapse.jpg?fit=fill&w=1400",
-      "source": "23milhas",
-      "description": "",
-      "category": "Circo Contemporâneo",
-      "category_normalized": "outros",
-      "display_time": "20:15"
-    }
-  },
-  {
-    "title": "Budô",
-    "start": "2026-12-03T20:40:00",
-    "url": "https://www.23milhas.pt/evento/leme-2026-budo/",
-    "source": "23milhas",
-    "extendedProps": {
-      "umbrella": "Cerca Trova [PT]",
-      "image": "https://img.bndlyr.com/nkqfjskujo/_assets/23milhas-leme_2026-site_budo.jpg?fit=fill&w=1400",
-      "source": "23milhas",
-      "description": "",
-      "category": "Circo Contemporâneo",
-      "category_normalized": "outros",
-      "display_time": "20:40"
-    }
-  },
-  {
-    "title": "ter-ter",
-    "start": "2026-12-04T17:30:00",
-    "url": "https://www.23milhas.pt/evento/leme-2026-ter-ter/",
-    "source": "23milhas",
-    "extendedProps": {
-      "umbrella": "On Peut Pas Oublier - OPPO [PT...",
-      "image": "https://img.bndlyr.com/nkqfjskujo/_assets/23milhas-leme_2026-site_ter-ter.jpg?fit=fill&w=1400",
-      "source": "23milhas",
-      "description": "",
-      "category": "Circo Contemporâneo",
-      "category_normalized": "outros",
-      "display_time": "17:30"
-    }
-  },
-  {
-    "title": "Entre Nó/S",
-    "start": "2026-12-04T18:00:00",
-    "url": "https://www.23milhas.pt/evento/leme-2026-entre-nos/",
-    "source": "23milhas",
-    "extendedProps": {
-      "umbrella": "Cristopher Ledezma [CR/PT]",
-      "image": "https://img.bndlyr.com/nkqfjskujo/_assets/23milhas-leme_2026-site_entrenos.jpg?fit=fill&w=1400",
-      "source": "23milhas",
-      "description": "",
-      "category": "Circo Contemporâneo",
-      "category_normalized": "outros",
-      "display_time": "18:00"
-    }
-  },
-  {
-    "title": "À Deriva",
-    "start": "2026-12-04T18:30:00",
-    "url": "https://www.23milhas.pt/evento/leme-2026-a-deriva/",
-    "source": "23milhas",
-    "extendedProps": {
-      "umbrella": "Fernando Nogueira [PT/BR]",
-      "image": "https://img.bndlyr.com/nkqfjskujo/_assets/23milhas-leme_2026-site_a-deriva.jpg?fit=fill&w=1400",
-      "source": "23milhas",
-      "description": "",
-      "category": "Circo Contemporâneo",
-      "category_normalized": "outros",
-      "display_time": "18:30"
-    }
-  },
-  {
-    "title": "Monstrum",
-    "start": "2026-12-04T19:00:00",
-    "url": "https://www.23milhas.pt/evento/leme-2026-monstrum/",
-    "source": "23milhas",
-    "extendedProps": {
-      "umbrella": "João Pataco & Miguel Balta...",
-      "image": "https://img.bndlyr.com/nkqfjskujo/_assets/23milhas-leme_2026-site_monstrum.jpg?fit=fill&w=1400",
-      "source": "23milhas",
-      "description": "",
-      "category": "Circo Contemporâneo",
-      "category_normalized": "outros",
-      "display_time": "19:00"
-    }
-  },
-  {
-    "title": "Ceramic Circus",
-    "start": "2026-12-04T21:00:00",
-    "url": "https://www.23milhas.pt/evento/leme-2026-ceramic-circus/",
-    "source": "23milhas",
-    "extendedProps": {
-      "umbrella": "Julien Vogel / Cie. Unlisted [...",
-      "image": "https://img.bndlyr.com/nkqfjskujo/_assets/23milhas-leme_2026-site_ceramiccircus.jpg?fit=fill&w=1400",
-      "source": "23milhas",
-      "description": "",
-      "category": "Circo Contemporâneo",
-      "category_normalized": "outros",
-      "display_time": "21:00"
-    }
-  },
-  {
-    "title": "IM BAU",
-    "start": "2026-12-05T14:30:00",
-    "url": "https://www.23milhas.pt/evento/leme-2026-im-bau/",
-    "source": "23milhas",
-    "extendedProps": {
-      "umbrella": "Roman Škadra [DE/SK]",
-      "image": "https://img.bndlyr.com/nkqfjskujo/_assets/23milhas-leme_2026-site_imbau.jpg?fit=fill&w=1400",
-      "source": "23milhas",
-      "description": "",
-      "category": "Circo Contemporâneo",
-      "category_normalized": "outros",
-      "display_time": "14:30"
-    }
-  },
-  {
     "title": "A Body and Other Objects (the short story)",
     "start": "2026-12-05T18:00:00",
     "url": "https://www.23milhas.pt/evento/leme-2026-a-body-and-other-objects-the-short-story/",
@@ -507,21 +342,6 @@
       "category": "Circo Contemporâneo",
       "category_normalized": "outros",
       "display_time": "18:00"
-    }
-  },
-  {
-    "title": "Secrets",
-    "start": "2026-12-05T19:00:00",
-    "url": "https://www.23milhas.pt/evento/leme-2026-secrets/",
-    "source": "23milhas",
-    "extendedProps": {
-      "umbrella": "Circo Eia [ES]",
-      "image": "https://img.bndlyr.com/nkqfjskujo/_assets/23milhas-leme_2026-site_secrets.jpg?fit=fill&w=1400",
-      "source": "23milhas",
-      "description": "",
-      "category": "Circo Contemporâneo",
-      "category_normalized": "outros",
-      "display_time": "19:00"
     }
   },
   {
@@ -567,66 +387,6 @@
       "category": "Música",
       "category_normalized": "música",
       "display_time": "21:30"
-    }
-  },
-  {
-    "title": "Oficina de equilíbrio em duo para famílias",
-    "start": "2026-12-06T00:00:00",
-    "url": "https://www.23milhas.pt/evento/leme-2026-oficina-de-equilibrio-em-duo-para-familias/",
-    "source": "23milhas",
-    "extendedProps": {
-      "umbrella": "23 Milhas",
-      "image": "",
-      "source": "23milhas",
-      "description": "Uma oficina para explorar o equilíbrio a dois através do corpo, do contacto e da confiança. Entre exercícios no chão, jogos de peso e contrapeso e pequenos desafios em dupla, crianças e familiares são convidados a descobrir diferentes formas de apoio e relação com o outro.",
-      "category": "Circo Contemporâneo",
-      "category_normalized": "outros",
-      "display_time": "Todo o dia"
-    }
-  },
-  {
-    "title": "No pressure… [work in progress]",
-    "start": "2026-12-06T00:00:00",
-    "url": "https://www.23milhas.pt/evento/leme-2026-no-pressure-work-in-progress/",
-    "source": "23milhas",
-    "extendedProps": {
-      "umbrella": "23 Milhas",
-      "image": "",
-      "source": "23milhas",
-      "description": "",
-      "category": "Circo Contemporâneo",
-      "category_normalized": "outros",
-      "display_time": "Todo o dia"
-    }
-  },
-  {
-    "title": "Putting bodies on the line [work in progress]",
-    "start": "2026-12-06T00:00:00",
-    "url": "https://www.23milhas.pt/evento/leme-2026-putting-bodies-on-the-line-work-in-progress/",
-    "source": "23milhas",
-    "extendedProps": {
-      "umbrella": "23 Milhas",
-      "image": "",
-      "source": "23milhas",
-      "description": "",
-      "category": "Circo Contemporâneo",
-      "category_normalized": "outros",
-      "display_time": "Todo o dia"
-    }
-  },
-  {
-    "title": "Oficina de métodos de processo coreográfico para circo contemporâneo",
-    "start": "2026-12-06T00:00:00",
-    "url": "https://www.23milhas.pt/evento/leme-2026-oficina-de-metodos-de-processo-coreografico-para-circo-contemporaneo/",
-    "source": "23milhas",
-    "extendedProps": {
-      "umbrella": "23 Milhas",
-      "image": "",
-      "source": "23milhas",
-      "description": "Junte-se aos criadores de 'Homúnculo' numa oficina prática de movimento, onde partilharam alguns dos seus métodos de processo coreográfico para a criação de circo.",
-      "category": "Circo Contemporâneo",
-      "category_normalized": "outros",
-      "display_time": "Todo o dia"
     }
   }
 ]
