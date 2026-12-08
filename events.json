@@ -31,7 +31,7 @@
   },
   {
     "title": "As mais belas coisas do mundo",
-    "start": "2026-12-09T10:30:00",
+    "start": "2026-12-09",
     "url": "https://www.teatroaveirense.pt/pt/evento/as-mais-belas/",
     "source": "teatro",
     "extendedProps": {
@@ -41,12 +41,12 @@
       "description": "Sessão para público escolar.A partir do texto de Valter Hugo Mãe, conta-se a história de uma menina que, dentro do abraço da avó, procura encontrar respostas para os mistérios da vida.",
       "category": "Teatro",
       "category_normalized": "teatro",
-      "display_time": "10:30 / 14:30"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "Espaço público: uma casa para todos",
-    "start": "2026-12-10T18:00:00",
+    "start": "2026-12-10",
     "url": "https://www.teatroaveirense.pt/pt/evento/espaco-publico-uma-casa-para-todos/",
     "source": "teatro",
     "extendedProps": {
@@ -56,7 +56,7 @@
       "description": "Conversa no âmbito do ciclo O Problema da Habitação, com Paula del Rio (arquiteta)",
       "category": "Conversa",
       "category_normalized": "outros",
-      "display_time": "18:00"
+      "display_time": "Todo o dia"
     }
   },
   {
@@ -166,7 +166,7 @@
   },
   {
     "title": "The Loneliest Man in Town",
-    "start": "2026-12-22",
+    "start": "2026-12-22T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/the-loneliest-man-in-town/",
     "source": "teatro",
     "extendedProps": {
@@ -176,7 +176,7 @@
       "description": "Um filme de Tizza Covi e Rainer Frimmel",
       "category": "Cinema",
       "category_normalized": "cinema",
-      "display_time": "Todo o dia"
+      "display_time": "21:30"
     }
   },
   {
@@ -301,7 +301,7 @@
   },
   {
     "title": "Wim Mertens",
-    "start": "2027-04-04T21:30:00",
+    "start": "2026-04-04",
     "url": "https://www.teatroaveirense.pt/pt/evento/wim-mertens/",
     "source": "teatro",
     "extendedProps": {
@@ -311,7 +311,7 @@
       "description": "Wim Mertens regressa aos palcos com uma nova digressão a solo, num espetáculo intimista em que o piano e a voz assumem todo o protagonismo.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
