@@ -1,37 +1,7 @@
 [
   {
     "title": "As mais belas coisas do mundo",
-    "start": "2026-12-08T16:00:00",
-    "url": "https://www.teatroaveirense.pt/pt/evento/as-mais-belas-coisas-do-mundo/",
-    "source": "teatro",
-    "extendedProps": {
-      "umbrella": "Joana Providência",
-      "image": "https://www.teatroaveirense.pt/imagens/eventos/as-mais-belas-coisas-do-mundo-joana-providencia_img6a7daa8911d8e.jpg",
-      "source": "teatro",
-      "description": "A partir do texto de Valter Hugo Mãe, conta-se a história de uma menina que, dentro do abraço da avó, procura encontrar respostas para os mistérios da vida.",
-      "category": "Teatro",
-      "category_normalized": "teatro",
-      "display_time": "16:00"
-    }
-  },
-  {
-    "title": "Armand",
-    "start": "2026-12-08T21:30:00",
-    "url": "https://www.teatroaveirense.pt/pt/evento/armand/",
-    "source": "teatro",
-    "extendedProps": {
-      "umbrella": "Os Filmes das Nossas Terças",
-      "image": "https://www.teatroaveirense.pt/imagens/eventos/armand-os-filmes-das-nossas-tercas_img6b058ecb0ecab.jpg",
-      "source": "teatro",
-      "description": "Um filme de Halfdan Ullmann Tøndel.",
-      "category": "Cinema",
-      "category_normalized": "cinema",
-      "display_time": "21:30"
-    }
-  },
-  {
-    "title": "As mais belas coisas do mundo",
-    "start": "2026-12-09",
+    "start": "2026-12-09T10:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/as-mais-belas/",
     "source": "teatro",
     "extendedProps": {
@@ -41,12 +11,12 @@
       "description": "Sessão para público escolar.A partir do texto de Valter Hugo Mãe, conta-se a história de uma menina que, dentro do abraço da avó, procura encontrar respostas para os mistérios da vida.",
       "category": "Teatro",
       "category_normalized": "teatro",
-      "display_time": "Todo o dia"
+      "display_time": "10:30 / 14:30"
     }
   },
   {
     "title": "Espaço público: uma casa para todos",
-    "start": "2026-12-10",
+    "start": "2026-12-10T18:00:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/espaco-publico-uma-casa-para-todos/",
     "source": "teatro",
     "extendedProps": {
@@ -56,7 +26,7 @@
       "description": "Conversa no âmbito do ciclo O Problema da Habitação, com Paula del Rio (arquiteta)",
       "category": "Conversa",
       "category_normalized": "outros",
-      "display_time": "Todo o dia"
+      "display_time": "18:00"
     }
   },
   {
@@ -301,7 +271,7 @@
   },
   {
     "title": "Wim Mertens",
-    "start": "2026-04-04",
+    "start": "2027-04-04T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/wim-mertens/",
     "source": "teatro",
     "extendedProps": {
@@ -311,7 +281,7 @@
       "description": "Wim Mertens regressa aos palcos com uma nova digressão a solo, num espetáculo intimista em que o piano e a voz assumem todo o protagonismo.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "Todo o dia"
+      "display_time": "21:30"
     }
   },
   {
