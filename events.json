@@ -1,20 +1,5 @@
 [
   {
-    "title": "Flamingo",
-    "start": "2026-12-11T21:30:00",
-    "url": "https://www.teatroaveirense.pt/pt/evento/flamingo/",
-    "source": "teatro",
-    "extendedProps": {
-      "umbrella": "Remy Tiburg",
-      "image": "https://www.teatroaveirense.pt/imagens/eventos/flamingo-remy-tiburg_img6a7dc5b072d02.jpg",
-      "source": "teatro",
-      "description": "Um espetáculo de dança onde a natureza ganha voz.",
-      "category": "Dança",
-      "category_normalized": "dança",
-      "display_time": "21:30"
-    }
-  },
-  {
     "title": "Concerto Coral - Cantar o Natal",
     "start": "2026-12-13T17:00:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/concerto-coral-cantar-o-natal/",
@@ -31,7 +16,7 @@
   },
   {
     "title": "Arquitetas da Liberdade",
-    "start": "2026-12-15",
+    "start": "2026-12-15T13:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/arquitetas-da-liberdade/",
     "source": "teatro",
     "extendedProps": {
@@ -41,7 +26,7 @@
       "description": "Uma exposição ao redor de mulheres e das casas pelas quais lutaram antes e depois do 25 de abril.",
       "category": "Exposição",
       "category_normalized": "outros",
-      "display_time": "Todo o dia"
+      "display_time": "13:30 / 18:30"
     }
   },
   {
@@ -135,6 +120,36 @@
     }
   },
   {
+    "title": "Um Corpo que Dança",
+    "start": "2027-01-05",
+    "url": "https://www.teatroaveirense.pt/pt/evento/o-corpo-que-danca/",
+    "source": "teatro",
+    "extendedProps": {
+      "umbrella": "Os Filmes das Nossas Terças/ Ciclo temático A Dança que nos Move",
+      "image": "https://www.teatroaveirense.pt/imagens/eventos/o-corpo-que-danca-os-filmes-das-nossas-tercas-ciclo-tematico-a-danca-que-nos-move_img6b1a8e6938a49.jpg",
+      "source": "teatro",
+      "description": "Um filme de Marco Martins.",
+      "category": "Cinema",
+      "category_normalized": "cinema",
+      "display_time": "Todo o dia"
+    }
+  },
+  {
+    "title": "Além do Horizonte - A Travessia",
+    "start": "2027-01-12T21:30:00",
+    "url": "https://www.teatroaveirense.pt/pt/evento/alem-do-horizonte-a-travessia/",
+    "source": "teatro",
+    "extendedProps": {
+      "umbrella": "Os Filmes das Nossas Terças",
+      "image": "https://www.teatroaveirense.pt/imagens/eventos/alem-do-horizonte-a-travessia-os-filmes-das-nossas-tercas_img6b1a8e7d094d5.jpg",
+      "source": "teatro",
+      "description": "Um filme de Fernando Vendrell.",
+      "category": "Cinema",
+      "category_normalized": "cinema",
+      "display_time": "21:30"
+    }
+  },
+  {
     "title": "Quebra-Cabeças",
     "start": "2027-01-15T14:00:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/quebra-cabecas-v/",
@@ -165,6 +180,21 @@
     }
   },
   {
+    "title": "Noite e Dia",
+    "start": "2027-01-19T21:30:00",
+    "url": "https://www.teatroaveirense.pt/pt/evento/noite-e-dia/",
+    "source": "teatro",
+    "extendedProps": {
+      "umbrella": "Os Filmes das Nossas Terças",
+      "image": "https://www.teatroaveirense.pt/imagens/eventos/noite-e-dia-os-filmes-das-nossas-tercas_img6b1a8e973c21f.jpg",
+      "source": "teatro",
+      "description": "Um filme de Tina Gharavi.",
+      "category": "Cinema",
+      "category_normalized": "cinema",
+      "display_time": "21:30"
+    }
+  },
+  {
     "title": "Andy Sheppard Trio",
     "start": "2027-01-20T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/andy-sheppard-trio/",
@@ -181,7 +211,7 @@
   },
   {
     "title": "Bokor",
-    "start": "2027-01-21T22:00:00",
+    "start": "2027-01-21",
     "url": "https://www.teatroaveirense.pt/pt/evento/bokor/",
     "source": "teatro",
     "extendedProps": {
@@ -191,12 +221,27 @@
       "description": "Bokor apresenta o seu novo EP \"naive\" onde se incluem os singles “Cancela” e “Ia Em Paz”.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "22:00"
+      "display_time": "Todo o dia"
+    }
+  },
+  {
+    "title": "Minotauro",
+    "start": "2027-01-26T21:30:00",
+    "url": "https://www.teatroaveirense.pt/pt/evento/minotauro/",
+    "source": "teatro",
+    "extendedProps": {
+      "umbrella": "Os Filmes das Nossas Terças",
+      "image": "https://www.teatroaveirense.pt/imagens/eventos/minotauro-os-filmes-das-nossas-tercas_img6b1a8eaceccd1.jpg",
+      "source": "teatro",
+      "description": "Um filme de Andrey Zvyagintsev.",
+      "category": "Cinema",
+      "category_normalized": "cinema",
+      "display_time": "21:30"
     }
   },
   {
     "title": "Nilton a solo",
-    "start": "2027-01-28T21:30:00",
+    "start": "2027-01-28",
     "url": "https://www.teatroaveirense.pt/pt/evento/nilton-a-solo/",
     "source": "teatro",
     "extendedProps": {
@@ -206,12 +251,12 @@
       "description": "Uma noite de humor com Nilton, num espetáculo a solo cheio de histórias, opiniões e observações sobre o quotidiano.",
       "category": "Stand Up",
       "category_normalized": "outros",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "A Re(invenção) dos GNR",
-    "start": "2027-01-29T21:30:00",
+    "start": "2027-01-29",
     "url": "https://www.teatroaveirense.pt/pt/evento/a-reinvencao-dos-gnr/",
     "source": "teatro",
     "extendedProps": {
@@ -221,12 +266,12 @@
       "description": "A propósito dos 45 anos dos GNR, o compositor Luís Figueiredo, o Oniros Ensemble e a cantora Patrícia Relvas reinventam e reinterpretam alguns temas dos primeiros discos da banda.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "O Calor do Lar",
-    "start": "2027-02-05T14:30:00",
+    "start": "2027-02-05",
     "url": "https://www.teatroaveirense.pt/pt/evento/o-calor-do-lar-v/",
     "source": "teatro",
     "extendedProps": {
@@ -236,7 +281,7 @@
       "description": "Sessão para público escolar.",
       "category": "Teatro",
       "category_normalized": "teatro",
-      "display_time": "14:30"
+      "display_time": "Todo o dia"
     }
   },
   {
@@ -256,7 +301,7 @@
   },
   {
     "title": "Songs of Seeking e Fragmentos de Viagens",
-    "start": "2027-02-06T21:30:00",
+    "start": "2027-02-06",
     "url": "https://www.teatroaveirense.pt/pt/evento/songs-of-seeking-e-fragmentos-de-viagens/",
     "source": "teatro",
     "extendedProps": {
@@ -266,12 +311,12 @@
       "description": "Projeto musical que acompanha as jornadas de Tomás e Sofia em busca de liberdade e autoconhecimento, cruzando canções, sonhos e histórias de transformação.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "Música na Escola 2027",
-    "start": "2027-02-07",
+    "start": "2027-02-07T16:00:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/musica-na-escola-2027/",
     "source": "teatro",
     "extendedProps": {
@@ -281,12 +326,12 @@
       "description": "Na edição de 2027 a Orquestra das Beiras apresenta “Pedro e o Lobo”, de Sergei Prokofiev.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "Todo o dia"
+      "display_time": "16:00"
     }
   },
   {
     "title": "Picas",
-    "start": "2027-02-11",
+    "start": "2027-02-11T22:00:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/picas/",
     "source": "teatro",
     "extendedProps": {
@@ -296,7 +341,7 @@
       "description": "Com formação em Jazz pelo Hot Clube de Portugal, Picas tem vindo a construir uma identidade própria no universo indie pop.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "Todo o dia"
+      "display_time": "22:00"
     }
   },
   {
@@ -481,7 +526,7 @@
   },
   {
     "title": "João Barreto Trio",
-    "start": "2027-03-17T21:30:00",
+    "start": "2027-03-17",
     "url": "https://www.teatroaveirense.pt/pt/evento/joao-barreto-trio/",
     "source": "teatro",
     "extendedProps": {
@@ -491,7 +536,7 @@
       "description": "O jovem pianista e compositor João Berreto apresenta o seu álbum de estreia Travessia, com Duarte Júlio no contrabaixo e João Araújo na bateria.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
@@ -511,7 +556,7 @@
   },
   {
     "title": "Dêem-me um Príncipe!",
-    "start": "2027-03-19",
+    "start": "2027-03-19T10:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/deem-me-um-principe-v/",
     "source": "teatro",
     "extendedProps": {
@@ -521,12 +566,12 @@
       "description": "Sessão para público escolar.",
       "category": "Multidisciplinar",
       "category_normalized": "outros",
-      "display_time": "Todo o dia"
+      "display_time": "10:30 / 14:30"
     }
   },
   {
     "title": "Dêem-me um Príncipe!",
-    "start": "2027-03-20",
+    "start": "2027-03-20T16:00:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/deem-me-um-principe/",
     "source": "teatro",
     "extendedProps": {
@@ -536,7 +581,7 @@
       "description": "[ESTREIA]Inspirado n’O Príncipe Nabo de Ilse Losa, Dêem-me um Príncipe! divaga sobre os absurdos da procura pelo par amoroso perfeito nos dias contemporâneos e as desilusões que daí advêm.",
       "category": "Multidisciplinar",
       "category_normalized": "outros",
-      "display_time": "Todo o dia"
+      "display_time": "16:00"
     }
   },
   {
@@ -811,7 +856,7 @@
   },
   {
     "title": "Benjamin Clementine",
-    "start": "2026-04-28",
+    "start": "2027-04-28T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/benjamin-clementine/",
     "source": "teatro",
     "extendedProps": {
@@ -821,7 +866,7 @@
       "description": "Uma oportunidade de viver de perto o trabalho ao vivo de Clementine: pessoal, espontâneo e intransigente.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "Todo o dia"
+      "display_time": "21:30"
     }
   },
   {
@@ -940,19 +985,6 @@
   },
   {
     "title": "Club Kid",
-    "start": "2026-12-11",
-    "url": "https://cinecartaz.publico.pt/filme/clube-kid-416278",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824966?tp=KM",
-      "display_time": "21:45, 00:10",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Club Kid",
     "start": "2026-12-12",
     "url": "https://cinecartaz.publico.pt/filme/clube-kid-416278",
     "source": "cinema",
@@ -998,19 +1030,6 @@
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/824966?tp=KM",
       "display_time": "21:45, 00:10",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Tudo Pelo Prazer",
-    "start": "2026-12-11",
-    "url": "https://cinecartaz.publico.pt/filme/prazer-416213",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824974?tp=KM",
-      "display_time": "14:15, 16:40, 18:55, 21:15, 23:40",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
@@ -1096,19 +1115,6 @@
   },
   {
     "title": "Astérix: O Reino da Núbia",
-    "start": "2026-12-11",
-    "url": "https://cinecartaz.publico.pt/filme/asterix-reino-nubia-416193",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824801?tp=KM",
-      "display_time": "14:00, 16:50, 19:15 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Astérix: O Reino da Núbia",
     "start": "2026-12-14",
     "url": "https://cinecartaz.publico.pt/filme/asterix-reino-nubia-416193",
     "source": "cinema",
@@ -1167,19 +1173,6 @@
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/824801?tp=KM",
       "display_time": "11:00, 14:00, 16:50, 19:15 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Hexe - O Reino da Magia",
-    "start": "2026-12-11",
-    "url": "https://cinecartaz.publico.pt/filme/hexe-reino-magia-416189",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824797?tp=KM",
-      "display_time": "13:05, 15:50, 18:40 (VP)",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
@@ -1252,19 +1245,6 @@
   },
   {
     "title": "Os Novos Sogros do Pior",
-    "start": "2026-12-11",
-    "url": "https://cinecartaz.publico.pt/filme/novos-sogros-pior-416192",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824920?tp=KM",
-      "display_time": "13:30, 16:00, 18:30, 21:00, 23:30",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Os Novos Sogros do Pior",
     "start": "2026-12-12",
     "url": "https://cinecartaz.publico.pt/filme/novos-sogros-pior-416192",
     "source": "cinema",
@@ -1330,19 +1310,6 @@
   },
   {
     "title": "Viana - A Lenda dos Corações de Ouro",
-    "start": "2026-12-11",
-    "url": "https://cinecartaz.publico.pt/filme/viana-lenda-coracoes-ouro-416112",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824396?tp=KM",
-      "display_time": "13:20, 16:10 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Viana - A Lenda dos Corações de Ouro",
     "start": "2026-12-14",
     "url": "https://cinecartaz.publico.pt/filme/viana-lenda-coracoes-ouro-416112",
     "source": "cinema",
@@ -1388,19 +1355,6 @@
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/824396?tp=KM",
       "display_time": "10:50, 13:20, 16:10 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "The Hunger Games: Amanhecer na Ceifa",
-    "start": "2026-12-11",
-    "url": "https://cinecartaz.publico.pt/filme/the-hunger-games-amanhecer-ceifa-416111",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824766?tp=KM",
-      "display_time": "13:10, 16:50, 20:20, 23:50",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
@@ -1473,19 +1427,6 @@
   },
   {
     "title": "Ebenezer - Um Conto de Natal",
-    "start": "2026-12-11",
-    "url": "https://cinecartaz.publico.pt/filme/ebenezer-conto-natal-416105",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824568?tp=KM",
-      "display_time": "21:30",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Ebenezer - Um Conto de Natal",
     "start": "2026-12-12",
     "url": "https://cinecartaz.publico.pt/filme/ebenezer-conto-natal-416105",
     "source": "cinema",
@@ -1531,19 +1472,6 @@
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/824568?tp=KM",
       "display_time": "21:30",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "A Paixão de Cristo",
-    "start": "2026-12-11",
-    "url": "https://cinecartaz.publico.pt/filme/a-paixao-de-cristo-99232",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824976?tp=KM",
-      "display_time": "19:05, 22:00",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
