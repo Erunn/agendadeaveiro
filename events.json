@@ -61,7 +61,7 @@
   },
   {
     "title": "The Loneliest Man in Town",
-    "start": "2026-12-22T21:30:00",
+    "start": "2026-12-22",
     "url": "https://www.teatroaveirense.pt/pt/evento/the-loneliest-man-in-town/",
     "source": "teatro",
     "extendedProps": {
@@ -71,12 +71,12 @@
       "description": "Um filme de Tizza Covi e Rainer Frimmel",
       "category": "Cinema",
       "category_normalized": "cinema",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "Concerto de Ano Novo",
-    "start": "2027-01-01",
+    "start": "2027-01-01T18:00:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/concerto-de-ano-novo/",
     "source": "teatro",
     "extendedProps": {
@@ -86,7 +86,22 @@
       "description": "A Orquestra das Beiras dá as boas-vindas ao novo ano com um concerto festivo, repleto de elegância, brilho e boa disposição.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "Todo o dia"
+      "display_time": "18:00"
+    }
+  },
+  {
+    "title": "Concerto de Ano Novo",
+    "start": "2027-01-02T21:30:00",
+    "url": "https://www.teatroaveirense.pt/pt/evento/concerto-de-ano-novo/",
+    "source": "teatro",
+    "extendedProps": {
+      "umbrella": "Com Sílvia Sequeira e Pedro Rodrigues / Henrique Constância, Direção Musical",
+      "image": "https://www.teatroaveirense.pt/imagens/eventos/concerto-de-ano-novo-com-silvia-sequeira-e-pedro-rodrigues-henrique-constancia-direcao-musical_img6b084f8c9221b.jpg",
+      "source": "teatro",
+      "description": "A Orquestra das Beiras dá as boas-vindas ao novo ano com um concerto festivo, repleto de elegância, brilho e boa disposição.",
+      "category": "Música",
+      "category_normalized": "música",
+      "display_time": "21:30"
     }
   },
   {
@@ -121,7 +136,7 @@
   },
   {
     "title": "Quebra-Cabeças",
-    "start": "2027-01-15T14:00:00",
+    "start": "2027-01-15",
     "url": "https://www.teatroaveirense.pt/pt/evento/quebra-cabecas-v/",
     "source": "teatro",
     "extendedProps": {
@@ -131,12 +146,12 @@
       "description": "Sessão para público escolar.",
       "category": "Dança",
       "category_normalized": "dança",
-      "display_time": "14:00"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "Quebra-Cabeças",
-    "start": "2027-01-16T16:00:00",
+    "start": "2027-01-16",
     "url": "https://www.teatroaveirense.pt/pt/evento/quebra-cabecas/",
     "source": "teatro",
     "extendedProps": {
@@ -146,12 +161,12 @@
       "description": "Com música, dança, circo e ilustração, este espetáculo para a infância, é feito de cabeças com quebra-cabeças dentro.",
       "category": "Dança",
       "category_normalized": "dança",
-      "display_time": "16:00"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "Noite e Dia",
-    "start": "2027-01-19T21:30:00",
+    "start": "2027-01-19",
     "url": "https://www.teatroaveirense.pt/pt/evento/noite-e-dia/",
     "source": "teatro",
     "extendedProps": {
@@ -161,12 +176,12 @@
       "description": "Um filme de Tina Gharavi.",
       "category": "Cinema",
       "category_normalized": "cinema",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "Andy Sheppard Trio",
-    "start": "2027-01-20T21:30:00",
+    "start": "2027-01-20",
     "url": "https://www.teatroaveirense.pt/pt/evento/andy-sheppard-trio/",
     "source": "teatro",
     "extendedProps": {
@@ -176,12 +191,12 @@
       "description": "O mais recente disco do saxofonista Andy Sheppard, “Salt Catchers”, conta com a pianista italiana Rita Marcotulli e o contrabaixista francês Michel Benita.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "Bokor",
-    "start": "2027-01-21T22:00:00",
+    "start": "2027-01-21",
     "url": "https://www.teatroaveirense.pt/pt/evento/bokor/",
     "source": "teatro",
     "extendedProps": {
@@ -191,12 +206,72 @@
       "description": "Bokor apresenta o seu novo EP \"naive\" onde se incluem os singles “Cancela” e “Ia Em Paz”.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "22:00"
+      "display_time": "Todo o dia"
+    }
+  },
+  {
+    "title": "Clareira",
+    "start": "2027-01-23T15:00:00",
+    "url": "https://www.teatroaveirense.pt/pt/evento/clareira/",
+    "source": "teatro",
+    "extendedProps": {
+      "umbrella": "Pedro Lamares",
+      "image": "https://www.teatroaveirense.pt/imagens/eventos/clareira-pedro-lameiro_img6b2161b30a134.jpg",
+      "source": "teatro",
+      "description": "Projeto de comunidade que parte da poesia para criar um espaço de pesquisa, experimentação e criação.",
+      "category": "Poesia",
+      "category_normalized": "outros",
+      "display_time": "15:00"
+    }
+  },
+  {
+    "title": "Clareira",
+    "start": "2027-02-20T15:00:00",
+    "url": "https://www.teatroaveirense.pt/pt/evento/clareira/",
+    "source": "teatro",
+    "extendedProps": {
+      "umbrella": "Pedro Lamares",
+      "image": "https://www.teatroaveirense.pt/imagens/eventos/clareira-pedro-lameiro_img6b2161b30a134.jpg",
+      "source": "teatro",
+      "description": "Projeto de comunidade que parte da poesia para criar um espaço de pesquisa, experimentação e criação.",
+      "category": "Poesia",
+      "category_normalized": "outros",
+      "display_time": "15:00"
+    }
+  },
+  {
+    "title": "Clareira",
+    "start": "2027-03-06T15:00:00",
+    "url": "https://www.teatroaveirense.pt/pt/evento/clareira/",
+    "source": "teatro",
+    "extendedProps": {
+      "umbrella": "Pedro Lamares",
+      "image": "https://www.teatroaveirense.pt/imagens/eventos/clareira-pedro-lameiro_img6b2161b30a134.jpg",
+      "source": "teatro",
+      "description": "Projeto de comunidade que parte da poesia para criar um espaço de pesquisa, experimentação e criação.",
+      "category": "Poesia",
+      "category_normalized": "outros",
+      "display_time": "15:00"
+    }
+  },
+  {
+    "title": "Clareira",
+    "start": "2027-04-17T15:00:00",
+    "url": "https://www.teatroaveirense.pt/pt/evento/clareira/",
+    "source": "teatro",
+    "extendedProps": {
+      "umbrella": "Pedro Lamares",
+      "image": "https://www.teatroaveirense.pt/imagens/eventos/clareira-pedro-lameiro_img6b2161b30a134.jpg",
+      "source": "teatro",
+      "description": "Projeto de comunidade que parte da poesia para criar um espaço de pesquisa, experimentação e criação.",
+      "category": "Poesia",
+      "category_normalized": "outros",
+      "display_time": "15:00"
     }
   },
   {
     "title": "Minotauro",
-    "start": "2027-01-26T21:30:00",
+    "start": "2027-01-26",
     "url": "https://www.teatroaveirense.pt/pt/evento/minotauro/",
     "source": "teatro",
     "extendedProps": {
@@ -206,12 +281,12 @@
       "description": "Um filme de Andrey Zvyagintsev.",
       "category": "Cinema",
       "category_normalized": "cinema",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "Nilton a solo",
-    "start": "2027-01-28T21:30:00",
+    "start": "2027-01-28",
     "url": "https://www.teatroaveirense.pt/pt/evento/nilton-a-solo/",
     "source": "teatro",
     "extendedProps": {
@@ -221,12 +296,12 @@
       "description": "Uma noite de humor com Nilton, num espetáculo a solo cheio de histórias, opiniões e observações sobre o quotidiano.",
       "category": "Stand Up",
       "category_normalized": "outros",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "A Re(invenção) dos GNR",
-    "start": "2027-01-29T21:30:00",
+    "start": "2027-01-29",
     "url": "https://www.teatroaveirense.pt/pt/evento/a-reinvencao-dos-gnr/",
     "source": "teatro",
     "extendedProps": {
@@ -236,7 +311,7 @@
       "description": "A propósito dos 45 anos dos GNR, o compositor Luís Figueiredo, o Oniros Ensemble e a cantora Patrícia Relvas reinventam e reinterpretam alguns temas dos primeiros discos da banda.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
@@ -271,7 +346,7 @@
   },
   {
     "title": "Songs of Seeking e Fragmentos de Viagens",
-    "start": "2027-02-06T21:30:00",
+    "start": "2027-02-06",
     "url": "https://www.teatroaveirense.pt/pt/evento/songs-of-seeking-e-fragmentos-de-viagens/",
     "source": "teatro",
     "extendedProps": {
@@ -281,7 +356,7 @@
       "description": "Projeto musical que acompanha as jornadas de Tomás e Sofia em busca de liberdade e autoconhecimento, cruzando canções, sonhos e histórias de transformação.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
@@ -301,7 +376,7 @@
   },
   {
     "title": "Picas",
-    "start": "2027-02-11T22:00:00",
+    "start": "2027-02-11",
     "url": "https://www.teatroaveirense.pt/pt/evento/picas/",
     "source": "teatro",
     "extendedProps": {
@@ -311,7 +386,22 @@
       "description": "Com formação em Jazz pelo Hot Clube de Portugal, Picas tem vindo a construir uma identidade própria no universo indie pop.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "22:00"
+      "display_time": "Todo o dia"
+    }
+  },
+  {
+    "title": "Cucu!",
+    "start": "2027-02-13",
+    "url": "https://www.teatroaveirense.pt/pt/evento/cucu/",
+    "source": "teatro",
+    "extendedProps": {
+      "umbrella": "Ricardo Falcão",
+      "image": "https://www.teatroaveirense.pt/imagens/eventos/cucu-ricardo-falcao_img6b216381413ae.jpg",
+      "source": "teatro",
+      "description": "Visita-guiada lúdica e encenada ao Teatro Aveirense destinada a todos os públicos.",
+      "category": "Visita Encenada",
+      "category_normalized": "outros",
+      "display_time": "Todo o dia"
     }
   },
   {
@@ -376,7 +466,7 @@
   },
   {
     "title": "O Palácio do Cidadãos",
-    "start": "2027-02-23T10:30:00",
+    "start": "2027-02-23",
     "url": "https://www.teatroaveirense.pt/pt/evento/o-palacio-do-cidadaos/",
     "source": "teatro",
     "extendedProps": {
@@ -386,12 +476,12 @@
       "description": "Sessão para público escolar.",
       "category": "Cinema",
       "category_normalized": "cinema",
-      "display_time": "10:30"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "FDS Fora de Série",
-    "start": "2027-02-25",
+    "start": "2027-02-25T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/fds-fora-de-serie/",
     "source": "teatro",
     "extendedProps": {
@@ -401,7 +491,7 @@
       "description": "Um espetáculo a solo de Hélder Brandão Antunes que cruza música e humor, numa experiência original e irreverente.",
       "category": "Stand Up",
       "category_normalized": "outros",
-      "display_time": "Todo o dia"
+      "display_time": "21:30"
     }
   },
   {
@@ -571,7 +661,7 @@
   },
   {
     "title": "Wim Mertens",
-    "start": "2026-04-04",
+    "start": "2027-04-04T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/wim-mertens/",
     "source": "teatro",
     "extendedProps": {
@@ -581,7 +671,7 @@
       "description": "Wim Mertens regressa aos palcos com uma nova digressão a solo, num espetáculo intimista em que o piano e a voz assumem todo o protagonismo.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "Todo o dia"
+      "display_time": "21:30"
     }
   },
   {
@@ -601,7 +691,7 @@
   },
   {
     "title": "Entre outras coisas, a pereira e o real",
-    "start": "2027-04-09T21:30:00",
+    "start": "2026-04-09",
     "url": "https://www.teatroaveirense.pt/pt/evento/entre-outras-coisas-a-pereira-e-o-real/",
     "source": "teatro",
     "extendedProps": {
@@ -611,7 +701,7 @@
       "description": "A partir dos olhares e das propostas de um conjunto de pessoas de origens, idades e disciplinas diversas, Sílvia Real e Miguel Pereira apresentam a sua nova criação, com a urgência de dizer alguma coisa em palco.",
       "category": "Dança",
       "category_normalized": "dança",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
@@ -631,7 +721,7 @@
   },
   {
     "title": "A Dança que nos move",
-    "start": "2027-04-15T18:00:00",
+    "start": "2026-04-15",
     "url": "https://www.teatroaveirense.pt/pt/evento/a-danca-que-nos-move-x/",
     "source": "teatro",
     "extendedProps": {
@@ -641,12 +731,12 @@
       "description": "Conversa inserida no ciclo temático A Dança que nos move com Olga Roriz e Daniel Tércio.",
       "category": "Conversa",
       "category_normalized": "outros",
-      "display_time": "18:00"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "O mundo inteiro à espera",
-    "start": "2027-04-17T21:30:00",
+    "start": "2026-04-17",
     "url": "https://www.teatroaveirense.pt/pt/evento/o-mundo-inteiro-a-espera/",
     "source": "teatro",
     "extendedProps": {
@@ -656,12 +746,12 @@
       "description": "A nova criação de Olga Roriz,O Mundo Inteiro à Espera, reflete sobre a aceleração do mundo contemporâneo, a solidão e a perda de empatia, propondo a pausa, o silêncio e a errância como formas de resistência.",
       "category": "Dança",
       "category_normalized": "dança",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "Precópio",
-    "start": "2026-04-20",
+    "start": "2027-04-20T10:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/precopio-x-red-cloud-teatro-de-marionetas/",
     "source": "teatro",
     "extendedProps": {
@@ -671,12 +761,12 @@
       "description": "Sessão para público escolar.",
       "category": "Teatro de Marionetas",
       "category_normalized": "teatro",
-      "display_time": "Todo o dia"
+      "display_time": "10:30 / 14:30"
     }
   },
   {
     "title": "Precópio",
-    "start": "2026-04-21",
+    "start": "2027-04-21T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/precopio/",
     "source": "teatro",
     "extendedProps": {
@@ -686,7 +776,7 @@
       "description": "No mês em que se celebra a Liberdade, o Teatro Aveirense repõe o projeto estreado em 2025, um dos 45 projetos apoiados pelo programa «Arte pela Democracia», uma iniciativa da Comissão Comemorativa 50 anos 25 de Abril em parceria com a Direção-Geral das Artes.",
       "category": "Teatro de Marionetas",
       "category_normalized": "teatro",
-      "display_time": "Todo o dia"
+      "display_time": "21:30"
     }
   },
   {
@@ -815,7 +905,7 @@
     "url": "https://cinecartaz.publico.pt/filme/dune-duna-parte-dois-416215",
     "source": "cinema",
     "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824859?tp=KM",
+      "image": "https://imagens.publicocdn.com/imagens.aspx/825125?tp=KM",
       "display_time": "20:20, 23:40 (ATMOS)",
       "source": "cinema",
       "category": "Cinema",
@@ -828,7 +918,7 @@
     "url": "https://cinecartaz.publico.pt/filme/dune-duna-parte-dois-416215",
     "source": "cinema",
     "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824859?tp=KM",
+      "image": "https://imagens.publicocdn.com/imagens.aspx/825125?tp=KM",
       "display_time": "13:10, 16:40, 20:20, 23:40 (ATMOS)",
       "source": "cinema",
       "category": "Cinema",
@@ -850,38 +940,12 @@
   },
   {
     "title": "Club Kid",
-    "start": "2026-12-14",
-    "url": "https://cinecartaz.publico.pt/filme/clube-kid-416278",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824966?tp=KM",
-      "display_time": "21:45, 00:10",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Club Kid",
     "start": "2026-12-15",
     "url": "https://cinecartaz.publico.pt/filme/clube-kid-416278",
     "source": "cinema",
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/824966?tp=KM",
       "display_time": "21:45, 00:10",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Tudo Pelo Prazer",
-    "start": "2026-12-14",
-    "url": "https://cinecartaz.publico.pt/filme/prazer-416213",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824974?tp=KM",
-      "display_time": "14:15, 16:40, 18:55, 21:15, 23:40",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
@@ -914,32 +978,6 @@
     }
   },
   {
-    "title": "Eu Sou Rocky",
-    "start": "2026-12-14",
-    "url": "https://cinecartaz.publico.pt/filme/rocky-416195",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824971?tp=KM",
-      "display_time": "19:05, 22:00",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Astérix: O Reino da Núbia",
-    "start": "2026-12-14",
-    "url": "https://cinecartaz.publico.pt/filme/asterix-reino-nubia-416193",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824801?tp=KM",
-      "display_time": "14:00, 16:50, 19:15 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
     "title": "Astérix: O Reino da Núbia",
     "start": "2026-12-15",
     "url": "https://cinecartaz.publico.pt/filme/asterix-reino-nubia-416193",
@@ -967,19 +1005,6 @@
   },
   {
     "title": "Hexe - O Reino da Magia",
-    "start": "2026-12-14",
-    "url": "https://cinecartaz.publico.pt/filme/hexe-reino-magia-416189",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824797?tp=KM",
-      "display_time": "13:05, 15:50, 18:40 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Hexe - O Reino da Magia",
     "start": "2026-12-15",
     "url": "https://cinecartaz.publico.pt/filme/hexe-reino-magia-416189",
     "source": "cinema",
@@ -999,19 +1024,6 @@
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/824797?tp=KM",
       "display_time": "13:05, 15:50, 18:40 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Os Novos Sogros do Pior",
-    "start": "2026-12-14",
-    "url": "https://cinecartaz.publico.pt/filme/novos-sogros-pior-416192",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824920?tp=KM",
-      "display_time": "13:30, 16:00, 18:30, 21:00, 23:30",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
@@ -1045,38 +1057,12 @@
   },
   {
     "title": "Viana - A Lenda dos Corações de Ouro",
-    "start": "2026-12-14",
-    "url": "https://cinecartaz.publico.pt/filme/viana-lenda-coracoes-ouro-416112",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824396?tp=KM",
-      "display_time": "13:20, 16:10 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Viana - A Lenda dos Corações de Ouro",
     "start": "2026-12-15",
     "url": "https://cinecartaz.publico.pt/filme/viana-lenda-coracoes-ouro-416112",
     "source": "cinema",
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/824396?tp=KM",
       "display_time": "13:20, 16:10 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "The Hunger Games: Amanhecer na Ceifa",
-    "start": "2026-12-14",
-    "url": "https://cinecartaz.publico.pt/filme/the-hunger-games-amanhecer-ceifa-416111",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824766?tp=KM",
-      "display_time": "13:10, 16:50, 20:20, 23:50",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
@@ -1103,19 +1089,6 @@
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/824766?tp=KM",
       "display_time": "13:00, 16:30, 20:05, 23:55",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Ebenezer - Um Conto de Natal",
-    "start": "2026-12-14",
-    "url": "https://cinecartaz.publico.pt/filme/ebenezer-conto-natal-416105",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824568?tp=KM",
-      "display_time": "21:30",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
