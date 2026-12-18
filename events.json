@@ -1,12 +1,90 @@
 [
   {
+    "title": "Angry Birds 3: O Filme",
+    "start": "2026-12-19",
+    "url": "https://cinecartaz.publico.pt/filme/angry-birds-3-filme-416218",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/825092?tp=KM",
+      "display_time": "10:50 (VP)",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Angry Birds 3: O Filme",
+    "start": "2026-12-20",
+    "url": "https://cinecartaz.publico.pt/filme/angry-birds-3-filme-416218",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/825092?tp=KM",
+      "display_time": "10:50 (VP)",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Dune - Duna: Parte Três",
+    "start": "2026-12-18",
+    "url": "https://cinecartaz.publico.pt/filme/dune-duna-parte-dois-416215",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/825125?tp=KM",
+      "display_time": "13:10, 16:40, 20:20, 23:40 (ATMOS)",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Dune - Duna: Parte Três",
+    "start": "2026-12-19",
+    "url": "https://cinecartaz.publico.pt/filme/dune-duna-parte-dois-416215",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/825125?tp=KM",
+      "display_time": "13:10, 16:40, 20:20, 23:40 (ATMOS)",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Dune - Duna: Parte Três",
+    "start": "2026-12-20",
+    "url": "https://cinecartaz.publico.pt/filme/dune-duna-parte-dois-416215",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/825125?tp=KM",
+      "display_time": "13:10, 16:40, 20:20, 23:40 (ATMOS)",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Dune - Duna: Parte Três",
+    "start": "2026-12-21",
+    "url": "https://cinecartaz.publico.pt/filme/dune-duna-parte-dois-416215",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/825125?tp=KM",
+      "display_time": "13:10, 16:40, 20:20, 23:40 (ATMOS)",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
     "title": "Dune - Duna: Parte Três",
     "start": "2026-12-22",
     "url": "https://cinecartaz.publico.pt/filme/dune-duna-parte-dois-416215",
     "source": "cinema",
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/825125?tp=KM",
-      "display_time": "20:20, 23:40 (ATMOS)",
+      "display_time": "13:10, 16:40, 20:20, 23:40 (ATMOS)",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
@@ -27,116 +105,77 @@
   },
   {
     "title": "Vingadores: Doomsday",
+    "start": "2026-12-18",
+    "url": "https://cinecartaz.publico.pt/filme/vingadores-doomsday-416214",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/825059?tp=KM",
+      "display_time": "14:50, 18:30, 22:00, 23:30 | 13:30, 17:10, 20:50 (ATMOS)",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Vingadores: Doomsday",
+    "start": "2026-12-21",
+    "url": "https://cinecartaz.publico.pt/filme/vingadores-doomsday-416214",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/825059?tp=KM",
+      "display_time": "14:50, 18:30, 22:00, 23:30 | 13:30, 17:10, 20:50 (ATMOS)",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Vingadores: Doomsday",
+    "start": "2026-12-22",
+    "url": "https://cinecartaz.publico.pt/filme/vingadores-doomsday-416214",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/825059?tp=KM",
+      "display_time": "14:50, 18:30, 22:00, 23:30 | 13:30, 17:10, 20:50 (ATMOS)",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Vingadores: Doomsday",
     "start": "2026-12-23",
     "url": "https://cinecartaz.publico.pt/filme/vingadores-doomsday-416214",
     "source": "cinema",
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/825059?tp=KM",
-      "display_time": "13:30, 17:10, 20:50 (ATMOS)",
+      "display_time": "14:50, 18:30, 22:00, 23:30 | 13:30, 17:10, 20:50 (ATMOS)",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
     }
   },
   {
-    "title": "Tudo Pelo Prazer",
-    "start": "2026-12-17",
-    "url": "https://cinecartaz.publico.pt/filme/prazer-416213",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824974?tp=KM",
-      "display_time": "14:15, 16:40, 18:55, 21:15, 23:40",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Tudo Pelo Prazer",
-    "start": "2026-12-18",
-    "url": "https://cinecartaz.publico.pt/filme/prazer-416213",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824974?tp=KM",
-      "display_time": "14:15, 16:40, 18:55, 21:15, 23:40",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Tudo Pelo Prazer",
+    "title": "Vingadores: Doomsday",
     "start": "2026-12-19",
-    "url": "https://cinecartaz.publico.pt/filme/prazer-416213",
+    "url": "https://cinecartaz.publico.pt/filme/vingadores-doomsday-416214",
     "source": "cinema",
     "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824974?tp=KM",
-      "display_time": "14:15, 16:40, 18:55, 21:15, 23:40",
+      "image": "https://imagens.publicocdn.com/imagens.aspx/825059?tp=KM",
+      "display_time": "11:10, 14:50, 18:30, 22:00, 23:30 | 13:30, 17:10, 20:50 (ATMOS)",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
     }
   },
   {
-    "title": "Tudo Pelo Prazer",
+    "title": "Vingadores: Doomsday",
     "start": "2026-12-20",
-    "url": "https://cinecartaz.publico.pt/filme/prazer-416213",
+    "url": "https://cinecartaz.publico.pt/filme/vingadores-doomsday-416214",
     "source": "cinema",
     "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824974?tp=KM",
-      "display_time": "14:15, 16:40, 18:55, 21:15, 23:40",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Tudo Pelo Prazer",
-    "start": "2026-12-21",
-    "url": "https://cinecartaz.publico.pt/filme/prazer-416213",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824974?tp=KM",
-      "display_time": "14:15, 16:40, 18:55, 21:15, 23:40",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Tudo Pelo Prazer",
-    "start": "2026-12-22",
-    "url": "https://cinecartaz.publico.pt/filme/prazer-416213",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824974?tp=KM",
-      "display_time": "14:15, 16:40, 18:55, 21:15, 24:00",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Tudo Pelo Prazer",
-    "start": "2026-12-23",
-    "url": "https://cinecartaz.publico.pt/filme/prazer-416213",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824974?tp=KM",
-      "display_time": "21:40, 00:10",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Astérix: O Reino da Núbia",
-    "start": "2026-12-17",
-    "url": "https://cinecartaz.publico.pt/filme/asterix-reino-nubia-416193",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824801?tp=KM",
-      "display_time": "14:00, 16:50, 19:15 (VP)",
+      "image": "https://imagens.publicocdn.com/imagens.aspx/825059?tp=KM",
+      "display_time": "11:10, 14:50, 18:30, 22:00, 23:30 | 13:30, 17:10, 20:50 (ATMOS)",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
@@ -149,7 +188,7 @@
     "source": "cinema",
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/824801?tp=KM",
-      "display_time": "14:00, 16:50, 19:15 (VP)",
+      "display_time": "14:00, 16:50 (VP)",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
@@ -162,7 +201,7 @@
     "source": "cinema",
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/824801?tp=KM",
-      "display_time": "14:00, 16:50, 19:15 (VP)",
+      "display_time": "14:00, 16:50 (VP)",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
@@ -175,7 +214,7 @@
     "source": "cinema",
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/824801?tp=KM",
-      "display_time": "14:00, 16:50, 19:15 (VP)",
+      "display_time": "14:00, 16:50 (VP)",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
@@ -188,7 +227,7 @@
     "source": "cinema",
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/824801?tp=KM",
-      "display_time": "14:00, 16:50, 19:15 (VP)",
+      "display_time": "14:00, 16:50 (VP)",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
@@ -201,7 +240,7 @@
     "source": "cinema",
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/824801?tp=KM",
-      "display_time": "11:00, 14:00, 16:50, 19:15 (VP)",
+      "display_time": "11:00, 14:00, 16:50 (VP)",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
@@ -214,111 +253,7 @@
     "source": "cinema",
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/824801?tp=KM",
-      "display_time": "11:00, 14:00, 16:50, 19:15 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Hexe - O Reino da Magia",
-    "start": "2026-12-17",
-    "url": "https://cinecartaz.publico.pt/filme/hexe-reino-magia-416189",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824797?tp=KM",
-      "display_time": "13:05, 15:50, 18:40 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Hexe - O Reino da Magia",
-    "start": "2026-12-18",
-    "url": "https://cinecartaz.publico.pt/filme/hexe-reino-magia-416189",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824797?tp=KM",
-      "display_time": "13:05, 15:50, 18:40 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Hexe - O Reino da Magia",
-    "start": "2026-12-21",
-    "url": "https://cinecartaz.publico.pt/filme/hexe-reino-magia-416189",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824797?tp=KM",
-      "display_time": "13:05, 15:50, 18:40 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Hexe - O Reino da Magia",
-    "start": "2026-12-22",
-    "url": "https://cinecartaz.publico.pt/filme/hexe-reino-magia-416189",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824797?tp=KM",
-      "display_time": "13:05, 15:50, 18:40 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Hexe - O Reino da Magia",
-    "start": "2026-12-23",
-    "url": "https://cinecartaz.publico.pt/filme/hexe-reino-magia-416189",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824797?tp=KM",
-      "display_time": "13:05, 15:50, 18:40 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Hexe - O Reino da Magia",
-    "start": "2026-12-19",
-    "url": "https://cinecartaz.publico.pt/filme/hexe-reino-magia-416189",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824797?tp=KM",
-      "display_time": "10:40, 13:05, 15:50, 18:40 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Hexe - O Reino da Magia",
-    "start": "2026-12-20",
-    "url": "https://cinecartaz.publico.pt/filme/hexe-reino-magia-416189",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824797?tp=KM",
-      "display_time": "10:40, 13:05, 18:40 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Os Novos Sogros do Pior",
-    "start": "2026-12-17",
-    "url": "https://cinecartaz.publico.pt/filme/novos-sogros-pior-416192",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824920?tp=KM",
-      "display_time": "13:30, 16:00, 18:30, 21:00, 23:30",
+      "display_time": "11:00, 14:00, 16:50 (VP)",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
@@ -331,7 +266,7 @@
     "source": "cinema",
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/824920?tp=KM",
-      "display_time": "13:30, 16:00, 18:30, 21:00, 23:30",
+      "display_time": "19:10, 21:40, 00:10",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
@@ -344,7 +279,7 @@
     "source": "cinema",
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/824920?tp=KM",
-      "display_time": "13:30, 16:00, 18:30, 21:00, 23:30",
+      "display_time": "19:10, 21:40, 00:10",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
@@ -357,7 +292,7 @@
     "source": "cinema",
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/824920?tp=KM",
-      "display_time": "13:30, 16:00, 18:30, 21:00, 23:30",
+      "display_time": "19:10, 21:40, 00:10",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
@@ -370,7 +305,7 @@
     "source": "cinema",
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/824920?tp=KM",
-      "display_time": "13:30, 16:00, 18:30, 21:00, 23:30",
+      "display_time": "19:10, 21:40, 00:10",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
@@ -383,7 +318,7 @@
     "source": "cinema",
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/824920?tp=KM",
-      "display_time": "13:30, 16:00, 18:30, 21:00, 23:30",
+      "display_time": "19:10, 21:40, 00:10",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
@@ -396,20 +331,85 @@
     "source": "cinema",
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/824920?tp=KM",
-      "display_time": "21:30, 00:05",
+      "display_time": "19:10, 21:40, 00:10",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
     }
   },
   {
-    "title": "The Hunger Games: Amanhecer na Ceifa",
-    "start": "2026-12-17",
-    "url": "https://cinecartaz.publico.pt/filme/the-hunger-games-amanhecer-ceifa-416111",
+    "title": "Hexe - O Reino da Magia",
+    "start": "2026-12-18",
+    "url": "https://cinecartaz.publico.pt/filme/hexe-reino-magia-416189",
     "source": "cinema",
     "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824766?tp=KM",
-      "display_time": "13:10, 16:50, 20:20, 23:50",
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824797?tp=KM",
+      "display_time": "13:20, 16:10, 18:55 (VP)",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Hexe - O Reino da Magia",
+    "start": "2026-12-21",
+    "url": "https://cinecartaz.publico.pt/filme/hexe-reino-magia-416189",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824797?tp=KM",
+      "display_time": "13:20, 16:10, 18:55 (VP)",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Hexe - O Reino da Magia",
+    "start": "2026-12-22",
+    "url": "https://cinecartaz.publico.pt/filme/hexe-reino-magia-416189",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824797?tp=KM",
+      "display_time": "13:20, 16:10, 18:55 (VP)",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Hexe - O Reino da Magia",
+    "start": "2026-12-23",
+    "url": "https://cinecartaz.publico.pt/filme/hexe-reino-magia-416189",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824797?tp=KM",
+      "display_time": "13:20, 16:10, 18:55 (VP)",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Hexe - O Reino da Magia",
+    "start": "2026-12-19",
+    "url": "https://cinecartaz.publico.pt/filme/hexe-reino-magia-416189",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824797?tp=KM",
+      "display_time": "10:40, 13:20, 16:10, 18:55 (VP)",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Hexe - O Reino da Magia",
+    "start": "2026-12-20",
+    "url": "https://cinecartaz.publico.pt/filme/hexe-reino-magia-416189",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824797?tp=KM",
+      "display_time": "10:40, 13:20, 16:10, 18:55 (VP)",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
@@ -422,7 +422,7 @@
     "source": "cinema",
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/824766?tp=KM",
-      "display_time": "13:10, 16:50, 20:20, 23:50",
+      "display_time": "13:00, 16:30, 20:05",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
@@ -435,7 +435,7 @@
     "source": "cinema",
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/824766?tp=KM",
-      "display_time": "13:10, 16:50, 20:20, 23:50",
+      "display_time": "13:00, 16:30, 20:05",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
@@ -448,7 +448,7 @@
     "source": "cinema",
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/824766?tp=KM",
-      "display_time": "13:10, 16:50, 20:20, 23:50",
+      "display_time": "13:00, 16:30, 20:05",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
@@ -461,7 +461,7 @@
     "source": "cinema",
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/824766?tp=KM",
-      "display_time": "13:10, 16:50, 20:20, 23:50",
+      "display_time": "13:00, 16:30, 20:05",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
@@ -474,7 +474,7 @@
     "source": "cinema",
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/824766?tp=KM",
-      "display_time": "13:10, 16:50 (ATMOS) | 20:20, 23:50",
+      "display_time": "13:00, 16:30, 20:05",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
@@ -487,7 +487,85 @@
     "source": "cinema",
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/824766?tp=KM",
-      "display_time": "13:00, 16:30, 20:05, 23:55",
+      "display_time": "13:00, 16:30, 20:05",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Ebenezer - Um Conto de Natal",
+    "start": "2026-12-18",
+    "url": "https://cinecartaz.publico.pt/filme/ebenezer-conto-natal-416105",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824568?tp=KM",
+      "display_time": "22:20",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Ebenezer - Um Conto de Natal",
+    "start": "2026-12-19",
+    "url": "https://cinecartaz.publico.pt/filme/ebenezer-conto-natal-416105",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824568?tp=KM",
+      "display_time": "22:20",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Ebenezer - Um Conto de Natal",
+    "start": "2026-12-20",
+    "url": "https://cinecartaz.publico.pt/filme/ebenezer-conto-natal-416105",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824568?tp=KM",
+      "display_time": "22:20",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Ebenezer - Um Conto de Natal",
+    "start": "2026-12-21",
+    "url": "https://cinecartaz.publico.pt/filme/ebenezer-conto-natal-416105",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824568?tp=KM",
+      "display_time": "22:20",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Ebenezer - Um Conto de Natal",
+    "start": "2026-12-22",
+    "url": "https://cinecartaz.publico.pt/filme/ebenezer-conto-natal-416105",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824568?tp=KM",
+      "display_time": "22:20",
+      "source": "cinema",
+      "category": "Cinema",
+      "category_normalized": "cinema"
+    }
+  },
+  {
+    "title": "Ebenezer - Um Conto de Natal",
+    "start": "2026-12-23",
+    "url": "https://cinecartaz.publico.pt/filme/ebenezer-conto-natal-416105",
+    "source": "cinema",
+    "extendedProps": {
+      "image": "https://imagens.publicocdn.com/imagens.aspx/824568?tp=KM",
+      "display_time": "22:20",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
