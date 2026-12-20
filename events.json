@@ -1,20 +1,5 @@
 [
   {
-    "title": "Começar tudo outra vez",
-    "start": "2026-12-19T21:30:00",
-    "url": "https://www.teatroaveirense.pt/pt/evento/comecar-tudo-outra-vez/",
-    "source": "teatro",
-    "extendedProps": {
-      "umbrella": "Tonan Quito e Raquel André",
-      "image": "https://www.teatroaveirense.pt/imagens/eventos/comecar-tudo-outra-vez-tonan-quito_img6a7dc83c809e6.jpg",
-      "source": "teatro",
-      "description": "Moldadas pelos seus próprios nascimentos, as personagens convidam-nos a sentar à mesa e a partilhar histórias, afetos e perguntas.",
-      "category": "Teatro",
-      "category_normalized": "teatro",
-      "display_time": "21:30"
-    }
-  },
-  {
     "title": "A Poesia das Pequenas Coisas [ESTREIA]",
     "start": "2026-12-20T11:00:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/a-poesia-das-pequenas-coisas-estreia/",
@@ -76,7 +61,7 @@
   },
   {
     "title": "Um Corpo que Dança",
-    "start": "2027-01-05",
+    "start": "2027-01-05T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/o-corpo-que-danca/",
     "source": "teatro",
     "extendedProps": {
@@ -86,7 +71,7 @@
       "description": "Um filme de Marco Martins.",
       "category": "Cinema",
       "category_normalized": "cinema",
-      "display_time": "Todo o dia"
+      "display_time": "21:30"
     }
   },
   {
@@ -181,7 +166,7 @@
   },
   {
     "title": "Clareira",
-    "start": "2026-12-19",
+    "start": "2027-01-23T15:00:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/clareira/",
     "source": "teatro",
     "extendedProps": {
@@ -191,7 +176,52 @@
       "description": "Projeto de comunidade que parte da poesia para criar um espaço de pesquisa, experimentação e criação.",
       "category": "Poesia",
       "category_normalized": "outros",
-      "display_time": "Todo o dia"
+      "display_time": "15:00"
+    }
+  },
+  {
+    "title": "Clareira",
+    "start": "2027-02-20T15:00:00",
+    "url": "https://www.teatroaveirense.pt/pt/evento/clareira/",
+    "source": "teatro",
+    "extendedProps": {
+      "umbrella": "Pedro Lamares",
+      "image": "https://www.teatroaveirense.pt/imagens/eventos/clareira-pedro-lameiro_img6b2161b30a134.jpg",
+      "source": "teatro",
+      "description": "Projeto de comunidade que parte da poesia para criar um espaço de pesquisa, experimentação e criação.",
+      "category": "Poesia",
+      "category_normalized": "outros",
+      "display_time": "15:00"
+    }
+  },
+  {
+    "title": "Clareira",
+    "start": "2027-03-06T15:00:00",
+    "url": "https://www.teatroaveirense.pt/pt/evento/clareira/",
+    "source": "teatro",
+    "extendedProps": {
+      "umbrella": "Pedro Lamares",
+      "image": "https://www.teatroaveirense.pt/imagens/eventos/clareira-pedro-lameiro_img6b2161b30a134.jpg",
+      "source": "teatro",
+      "description": "Projeto de comunidade que parte da poesia para criar um espaço de pesquisa, experimentação e criação.",
+      "category": "Poesia",
+      "category_normalized": "outros",
+      "display_time": "15:00"
+    }
+  },
+  {
+    "title": "Clareira",
+    "start": "2027-04-17T15:00:00",
+    "url": "https://www.teatroaveirense.pt/pt/evento/clareira/",
+    "source": "teatro",
+    "extendedProps": {
+      "umbrella": "Pedro Lamares",
+      "image": "https://www.teatroaveirense.pt/imagens/eventos/clareira-pedro-lameiro_img6b2161b30a134.jpg",
+      "source": "teatro",
+      "description": "Projeto de comunidade que parte da poesia para criar um espaço de pesquisa, experimentação e criação.",
+      "category": "Poesia",
+      "category_normalized": "outros",
+      "display_time": "15:00"
     }
   },
   {
@@ -301,7 +331,7 @@
   },
   {
     "title": "Picas",
-    "start": "2027-02-11",
+    "start": "2027-02-11T22:00:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/picas/",
     "source": "teatro",
     "extendedProps": {
@@ -311,12 +341,12 @@
       "description": "Com formação em Jazz pelo Hot Clube de Portugal, Picas tem vindo a construir uma identidade própria no universo indie pop.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "Todo o dia"
+      "display_time": "22:00"
     }
   },
   {
     "title": "Cucu!",
-    "start": "2027-02-13",
+    "start": "2027-02-13T16:00:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/cucu/",
     "source": "teatro",
     "extendedProps": {
@@ -326,12 +356,27 @@
       "description": "Visita-guiada lúdica e encenada ao Teatro Aveirense destinada a todos os públicos.",
       "category": "Visita Encenada",
       "category_normalized": "outros",
-      "display_time": "Todo o dia"
+      "display_time": "16:00"
+    }
+  },
+  {
+    "title": "Cucu!",
+    "start": "2027-02-14T11:00:00",
+    "url": "https://www.teatroaveirense.pt/pt/evento/cucu/",
+    "source": "teatro",
+    "extendedProps": {
+      "umbrella": "Ricardo Falcão",
+      "image": "https://www.teatroaveirense.pt/imagens/eventos/cucu-ricardo-falcao_img6b216381413ae.jpg",
+      "source": "teatro",
+      "description": "Visita-guiada lúdica e encenada ao Teatro Aveirense destinada a todos os públicos.",
+      "category": "Visita Encenada",
+      "category_normalized": "outros",
+      "display_time": "11:00"
     }
   },
   {
     "title": "Lan Trio",
-    "start": "2027-02-17",
+    "start": "2027-02-17T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/lan-trio/",
     "source": "teatro",
     "extendedProps": {
@@ -341,12 +386,12 @@
       "description": "“Chamas” é o terceiro álbum de estúdio do LAN Trio, um dos grupos mais emblemáticos do jazz europeu contemporâneo.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "Todo o dia"
+      "display_time": "21:30"
     }
   },
   {
     "title": "A Dança que nos move",
-    "start": "2027-02-18",
+    "start": "2027-02-18T18:00:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/a-danca-que-nos-move-henrique-amoedo/",
     "source": "teatro",
     "extendedProps": {
@@ -356,7 +401,7 @@
       "description": "Conversa inserida no ciclo temático A Dança que nos move, com Henrique Amoedo, Diretor Artístico da Companhia Dançando com a Diferença.",
       "category": "Conversa",
       "category_normalized": "outros",
-      "display_time": "Todo o dia"
+      "display_time": "18:00"
     }
   },
   {
@@ -421,7 +466,7 @@
   },
   {
     "title": "António Zambujo",
-    "start": "2027-02-26",
+    "start": "2027-02-26T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/antonio-zambujo/",
     "source": "teatro",
     "extendedProps": {
@@ -431,7 +476,22 @@
       "description": "O músico apresenta ao vivo o seu décimo primeiro álbum de estúdio.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "Todo o dia"
+      "display_time": "21:30"
+    }
+  },
+  {
+    "title": "António Zambujo",
+    "start": "2027-02-27T21:30:00",
+    "url": "https://www.teatroaveirense.pt/pt/evento/antonio-zambujo/",
+    "source": "teatro",
+    "extendedProps": {
+      "umbrella": "Oração ao Tempo",
+      "image": "https://www.teatroaveirense.pt/imagens/eventos/antonio-zambujo-oracao-ao-tempo_img6ab26113e9079.png",
+      "source": "teatro",
+      "description": "O músico apresenta ao vivo o seu décimo primeiro álbum de estúdio.",
+      "category": "Música",
+      "category_normalized": "música",
+      "display_time": "21:30"
     }
   },
   {
@@ -466,7 +526,7 @@
   },
   {
     "title": "Exílio",
-    "start": "2027-03-06",
+    "start": "2027-03-06T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/exilio/",
     "source": "teatro",
     "extendedProps": {
@@ -476,12 +536,12 @@
       "description": "“Exílio” é uma nova criação de Miguel Moreira em colaboração com Romeu Runa que explora as sensações corporais do deslocamento, do isolamento e da resiliência.",
       "category": "Dança",
       "category_normalized": "dança",
-      "display_time": "Todo o dia"
+      "display_time": "21:30"
     }
   },
   {
     "title": "Mães Solteiras",
-    "start": "2027-03-11",
+    "start": "2027-03-11T22:00:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/maes-solteiras/",
     "source": "teatro",
     "extendedProps": {
@@ -491,7 +551,7 @@
       "description": "Mães Solteiras apresentam o seu segundo álbum \"Puxa-Vida\", entre o punk e o hardcore.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "Todo o dia"
+      "display_time": "22:00"
     }
   },
   {
@@ -541,7 +601,7 @@
   },
   {
     "title": "Dêem-me um Príncipe!",
-    "start": "2027-03-20",
+    "start": "2027-03-20T16:00:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/deem-me-um-principe/",
     "source": "teatro",
     "extendedProps": {
@@ -551,7 +611,7 @@
       "description": "[ESTREIA]Inspirado n’O Príncipe Nabo de Ilse Losa, Dêem-me um Príncipe! divaga sobre os absurdos da procura pelo par amoroso perfeito nos dias contemporâneos e as desilusões que daí advêm.",
       "category": "Multidisciplinar",
       "category_normalized": "outros",
-      "display_time": "Todo o dia"
+      "display_time": "16:00"
     }
   },
   {
@@ -616,7 +676,7 @@
   },
   {
     "title": "Férias no Teatro",
-    "start": "2027-03-30",
+    "start": "2027-03-30T09:00:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/ferias-no-teatro/",
     "source": "teatro",
     "extendedProps": {
@@ -626,12 +686,57 @@
       "description": "Nesta Páscoa o Teatro Aveirense convida as crianças a viver dias de descoberta, criatividade e partilha!",
       "category": "Multidisciplinar",
       "category_normalized": "outros",
-      "display_time": "Todo o dia"
+      "display_time": "09:00 / 17:00"
+    }
+  },
+  {
+    "title": "Férias no Teatro",
+    "start": "2027-03-31T09:00:00",
+    "url": "https://www.teatroaveirense.pt/pt/evento/ferias-no-teatro/",
+    "source": "teatro",
+    "extendedProps": {
+      "umbrella": "Um tempo para criar, imaginar e explorar",
+      "image": "https://www.teatroaveirense.pt/imagens/eventos/ferias-no-teatro-um-tempo-para-criar-imaginar-e-explorar_img6b11553d2d038.jpg",
+      "source": "teatro",
+      "description": "Nesta Páscoa o Teatro Aveirense convida as crianças a viver dias de descoberta, criatividade e partilha!",
+      "category": "Multidisciplinar",
+      "category_normalized": "outros",
+      "display_time": "09:00 / 17:00"
+    }
+  },
+  {
+    "title": "Férias no Teatro",
+    "start": "2027-04-01T09:00:00",
+    "url": "https://www.teatroaveirense.pt/pt/evento/ferias-no-teatro/",
+    "source": "teatro",
+    "extendedProps": {
+      "umbrella": "Um tempo para criar, imaginar e explorar",
+      "image": "https://www.teatroaveirense.pt/imagens/eventos/ferias-no-teatro-um-tempo-para-criar-imaginar-e-explorar_img6b11553d2d038.jpg",
+      "source": "teatro",
+      "description": "Nesta Páscoa o Teatro Aveirense convida as crianças a viver dias de descoberta, criatividade e partilha!",
+      "category": "Multidisciplinar",
+      "category_normalized": "outros",
+      "display_time": "09:00 / 17:00"
+    }
+  },
+  {
+    "title": "Férias no Teatro",
+    "start": "2027-04-02T09:00:00",
+    "url": "https://www.teatroaveirense.pt/pt/evento/ferias-no-teatro/",
+    "source": "teatro",
+    "extendedProps": {
+      "umbrella": "Um tempo para criar, imaginar e explorar",
+      "image": "https://www.teatroaveirense.pt/imagens/eventos/ferias-no-teatro-um-tempo-para-criar-imaginar-e-explorar_img6b11553d2d038.jpg",
+      "source": "teatro",
+      "description": "Nesta Páscoa o Teatro Aveirense convida as crianças a viver dias de descoberta, criatividade e partilha!",
+      "category": "Multidisciplinar",
+      "category_normalized": "outros",
+      "display_time": "09:00 / 17:00"
     }
   },
   {
     "title": "Wim Mertens",
-    "start": "2026-04-04",
+    "start": "2027-04-04T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/wim-mertens/",
     "source": "teatro",
     "extendedProps": {
@@ -641,7 +746,7 @@
       "description": "Wim Mertens regressa aos palcos com uma nova digressão a solo, num espetáculo intimista em que o piano e a voz assumem todo o protagonismo.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "Todo o dia"
+      "display_time": "21:30"
     }
   },
   {
@@ -676,7 +781,7 @@
   },
   {
     "title": "Festival Termómetro",
-    "start": "2027-04-14T21:30:00",
+    "start": "2026-04-14",
     "url": "https://www.teatroaveirense.pt/pt/evento/festival-termometro-bla/",
     "source": "teatro",
     "extendedProps": {
@@ -686,12 +791,12 @@
       "description": "Criado em 1994 pelo radialista Fernando Alvim, o Festival Termómetro chega à sua 31.ª edição, afirmando-se como um dos mais antigos e ativos festivais portugueses.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "A Dança que nos move",
-    "start": "2026-04-15",
+    "start": "2027-04-15T18:00:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/a-danca-que-nos-move-x/",
     "source": "teatro",
     "extendedProps": {
@@ -701,12 +806,12 @@
       "description": "Conversa inserida no ciclo temático A Dança que nos move com Olga Roriz e Daniel Tércio.",
       "category": "Conversa",
       "category_normalized": "outros",
-      "display_time": "Todo o dia"
+      "display_time": "18:00"
     }
   },
   {
     "title": "O mundo inteiro à espera",
-    "start": "2026-04-17",
+    "start": "2027-04-17T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/o-mundo-inteiro-a-espera/",
     "source": "teatro",
     "extendedProps": {
@@ -716,7 +821,7 @@
       "description": "A nova criação de Olga Roriz,O Mundo Inteiro à Espera, reflete sobre a aceleração do mundo contemporâneo, a solidão e a perda de empatia, propondo a pausa, o silêncio e a errância como formas de resistência.",
       "category": "Dança",
       "category_normalized": "dança",
-      "display_time": "Todo o dia"
+      "display_time": "21:30"
     }
   },
   {
@@ -781,7 +886,7 @@
   },
   {
     "title": "Benjamin Clementine",
-    "start": "2026-04-28",
+    "start": "2027-04-28T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/benjamin-clementine/",
     "source": "teatro",
     "extendedProps": {
@@ -791,12 +896,12 @@
       "description": "Uma oportunidade de viver de perto o trabalho ao vivo de Clementine: pessoal, espontâneo e intransigente.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "Todo o dia"
+      "display_time": "21:30"
     }
   },
   {
     "title": "6ª Bienal Reencontros de Música Contemporânea",
-    "start": "2026-04-29",
+    "start": "2027-04-29",
     "url": "https://www.teatroaveirense.pt/pt/evento/6-bienal-reencontros-de-musica-contemporanea/",
     "source": "teatro",
     "extendedProps": {
@@ -841,7 +946,7 @@
   },
   {
     "title": "David Fonseca",
-    "start": "2026-05-26",
+    "start": "2027-05-26T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/david-fonseca/",
     "source": "teatro",
     "extendedProps": {
@@ -851,20 +956,7 @@
       "description": "David Fonseca regressa ao palco do Teatro Aveirense para apresentar \"Viagem Sem Mapa\", num concerto a solo que promete ser memorável.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "Todo o dia"
-    }
-  },
-  {
-    "title": "Angry Birds 3: O Filme",
-    "start": "2026-12-19",
-    "url": "https://cinecartaz.publico.pt/filme/angry-birds-3-filme-416218",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/825092?tp=KM",
-      "display_time": "10:50 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
+      "display_time": "21:30"
     }
   },
   {
@@ -875,19 +967,6 @@
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/825092?tp=KM",
       "display_time": "10:50 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Dune - Duna: Parte Três",
-    "start": "2026-12-19",
-    "url": "https://cinecartaz.publico.pt/filme/dune-duna-parte-dois-416215",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/825125?tp=KM",
-      "display_time": "13:10, 16:40, 20:20, 23:40 (ATMOS)",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
@@ -979,19 +1058,6 @@
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/825059?tp=KM",
       "display_time": "14:50, 18:30, 22:00, 23:30 | 13:30, 17:10, 20:50 (ATMOS)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Vingadores: Doomsday",
-    "start": "2026-12-19",
-    "url": "https://cinecartaz.publico.pt/filme/vingadores-doomsday-416214",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/825059?tp=KM",
-      "display_time": "11:10, 14:50, 18:30, 22:00, 23:30 | 13:30, 17:10, 20:50 (ATMOS)",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
@@ -1051,38 +1117,12 @@
   },
   {
     "title": "Astérix: O Reino da Núbia",
-    "start": "2026-12-19",
-    "url": "https://cinecartaz.publico.pt/filme/asterix-reino-nubia-416193",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824801?tp=KM",
-      "display_time": "11:00, 14:00, 16:50 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Astérix: O Reino da Núbia",
     "start": "2026-12-20",
     "url": "https://cinecartaz.publico.pt/filme/asterix-reino-nubia-416193",
     "source": "cinema",
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/824801?tp=KM",
       "display_time": "11:00, 14:00, 16:50 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Os Novos Sogros do Pior",
-    "start": "2026-12-19",
-    "url": "https://cinecartaz.publico.pt/filme/novos-sogros-pior-416192",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824920?tp=KM",
-      "display_time": "19:10, 21:40, 00:10",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
@@ -1174,19 +1214,6 @@
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/824797?tp=KM",
       "display_time": "13:20, 16:10, 18:55 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Hexe - O Reino da Magia",
-    "start": "2026-12-19",
-    "url": "https://cinecartaz.publico.pt/filme/hexe-reino-magia-416189",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824797?tp=KM",
-      "display_time": "10:40, 13:20, 16:10, 18:55 (VP)",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
@@ -1207,19 +1234,6 @@
   },
   {
     "title": "The Hunger Games: Amanhecer na Ceifa",
-    "start": "2026-12-19",
-    "url": "https://cinecartaz.publico.pt/filme/the-hunger-games-amanhecer-ceifa-416111",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824766?tp=KM",
-      "display_time": "13:00, 16:30, 20:05",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "The Hunger Games: Amanhecer na Ceifa",
     "start": "2026-12-20",
     "url": "https://cinecartaz.publico.pt/filme/the-hunger-games-amanhecer-ceifa-416111",
     "source": "cinema",
@@ -1265,19 +1279,6 @@
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/824766?tp=KM",
       "display_time": "13:00, 16:30, 20:05",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Ebenezer - Um Conto de Natal",
-    "start": "2026-12-19",
-    "url": "https://cinecartaz.publico.pt/filme/ebenezer-conto-natal-416105",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824568?tp=KM",
-      "display_time": "22:20",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
