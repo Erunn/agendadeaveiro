@@ -21,9 +21,9 @@
     "source": "teatro",
     "extendedProps": {
       "umbrella": "Com Sílvia Sequeira e Pedro Rodrigues / Henrique Constância, Direção Musical",
-      "image": "https://www.teatroaveirense.pt/imagens/eventos/concerto-de-ano-novo-com-silvia-sequeira-e-pedro-rodrigues-henrique-constancia-direcao-musical_img6b084f8c9221b.jpg",
+      "image": "https://www.teatroaveirense.pt/imagens/eventos/concerto-de-ano-novo-com-silvia-sequeira-e-pedro-rodrigues-henrique-constancia-direcao-musical_img6b29035049329.jpg",
       "source": "teatro",
-      "description": "A Orquestra das Beiras dá as boas-vindas ao novo ano com um concerto festivo, repleto de elegância, brilho e boa disposição.",
+      "description": "[ESGOTADO]A Orquestra das Beiras dá as boas-vindas ao novo ano com um concerto festivo, repleto de elegância, brilho e boa disposição.",
       "category": "Música",
       "category_normalized": "música",
       "display_time": "18:00"
@@ -36,9 +36,9 @@
     "source": "teatro",
     "extendedProps": {
       "umbrella": "Com Sílvia Sequeira e Pedro Rodrigues / Henrique Constância, Direção Musical",
-      "image": "https://www.teatroaveirense.pt/imagens/eventos/concerto-de-ano-novo-com-silvia-sequeira-e-pedro-rodrigues-henrique-constancia-direcao-musical_img6b084f8c9221b.jpg",
+      "image": "https://www.teatroaveirense.pt/imagens/eventos/concerto-de-ano-novo-com-silvia-sequeira-e-pedro-rodrigues-henrique-constancia-direcao-musical_img6b29035049329.jpg",
       "source": "teatro",
-      "description": "A Orquestra das Beiras dá as boas-vindas ao novo ano com um concerto festivo, repleto de elegância, brilho e boa disposição.",
+      "description": "[ESGOTADO]A Orquestra das Beiras dá as boas-vindas ao novo ano com um concerto festivo, repleto de elegância, brilho e boa disposição.",
       "category": "Música",
       "category_normalized": "música",
       "display_time": "21:30"
@@ -61,7 +61,7 @@
   },
   {
     "title": "Além do Horizonte - A Travessia",
-    "start": "2027-01-12",
+    "start": "2027-01-12T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/alem-do-horizonte-a-travessia/",
     "source": "teatro",
     "extendedProps": {
@@ -71,7 +71,7 @@
       "description": "Um filme de Fernando Vendrell.",
       "category": "Cinema",
       "category_normalized": "cinema",
-      "display_time": "Todo o dia"
+      "display_time": "21:30"
     }
   },
   {
@@ -241,7 +241,7 @@
   },
   {
     "title": "A Re(invenção) dos GNR",
-    "start": "2027-01-29T21:30:00",
+    "start": "2027-01-29",
     "url": "https://www.teatroaveirense.pt/pt/evento/a-reinvencao-dos-gnr/",
     "source": "teatro",
     "extendedProps": {
@@ -251,12 +251,12 @@
       "description": "A propósito dos 45 anos dos GNR, o compositor Luís Figueiredo, o Oniros Ensemble e a cantora Patrícia Relvas reinventam e reinterpretam alguns temas dos primeiros discos da banda.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "O Calor do Lar",
-    "start": "2027-02-05T14:30:00",
+    "start": "2027-02-05",
     "url": "https://www.teatroaveirense.pt/pt/evento/o-calor-do-lar-v/",
     "source": "teatro",
     "extendedProps": {
@@ -266,7 +266,7 @@
       "description": "Sessão para público escolar.",
       "category": "Teatro",
       "category_normalized": "teatro",
-      "display_time": "14:30"
+      "display_time": "Todo o dia"
     }
   },
   {
@@ -361,7 +361,7 @@
   },
   {
     "title": "Lan Trio",
-    "start": "2027-02-17",
+    "start": "2027-02-17T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/lan-trio/",
     "source": "teatro",
     "extendedProps": {
@@ -371,12 +371,12 @@
       "description": "“Chamas” é o terceiro álbum de estúdio do LAN Trio, um dos grupos mais emblemáticos do jazz europeu contemporâneo.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "Todo o dia"
+      "display_time": "21:30"
     }
   },
   {
     "title": "A Dança que nos move",
-    "start": "2027-02-18",
+    "start": "2027-02-18T18:00:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/a-danca-que-nos-move-henrique-amoedo/",
     "source": "teatro",
     "extendedProps": {
@@ -386,7 +386,7 @@
       "description": "Conversa inserida no ciclo temático A Dança que nos move, com Henrique Amoedo, Diretor Artístico da Companhia Dançando com a Diferença.",
       "category": "Conversa",
       "category_normalized": "outros",
-      "display_time": "Todo o dia"
+      "display_time": "18:00"
     }
   },
   {
@@ -406,7 +406,7 @@
   },
   {
     "title": "Bichos",
-    "start": "2027-02-20T21:30:00",
+    "start": "2027-02-20",
     "url": "https://www.teatroaveirense.pt/pt/evento/bichos/",
     "source": "teatro",
     "extendedProps": {
@@ -416,12 +416,12 @@
       "description": "Bichos é um espetáculo trabalhado a partir da obra homónima de Miguel Torga, que pretende abordar questões fundamentais sobre a sociedade e a própria existência.",
       "category": "Dança",
       "category_normalized": "dança",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "O Palácio do Cidadãos",
-    "start": "2027-02-23T10:30:00",
+    "start": "2027-02-23",
     "url": "https://www.teatroaveirense.pt/pt/evento/o-palacio-do-cidadaos/",
     "source": "teatro",
     "extendedProps": {
@@ -431,7 +431,7 @@
       "description": "Sessão para público escolar.",
       "category": "Cinema",
       "category_normalized": "cinema",
-      "display_time": "10:30"
+      "display_time": "Todo o dia"
     }
   },
   {
@@ -451,7 +451,7 @@
   },
   {
     "title": "António Zambujo",
-    "start": "2027-02-26T21:30:00",
+    "start": "2027-02-26",
     "url": "https://www.teatroaveirense.pt/pt/evento/antonio-zambujo/",
     "source": "teatro",
     "extendedProps": {
@@ -461,27 +461,12 @@
       "description": "O músico apresenta ao vivo o seu décimo primeiro álbum de estúdio.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "21:30"
-    }
-  },
-  {
-    "title": "António Zambujo",
-    "start": "2027-02-27T21:30:00",
-    "url": "https://www.teatroaveirense.pt/pt/evento/antonio-zambujo/",
-    "source": "teatro",
-    "extendedProps": {
-      "umbrella": "Oração ao Tempo",
-      "image": "https://www.teatroaveirense.pt/imagens/eventos/antonio-zambujo-oracao-ao-tempo_img6ab26113e9079.png",
-      "source": "teatro",
-      "description": "O músico apresenta ao vivo o seu décimo primeiro álbum de estúdio.",
-      "category": "Música",
-      "category_normalized": "música",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "Corpos em Comum",
-    "start": "2027-02-28T15:00:00",
+    "start": "2027-02-28",
     "url": "https://www.teatroaveirense.pt/pt/evento/corpos-em-comum/",
     "source": "teatro",
     "extendedProps": {
@@ -491,7 +476,7 @@
       "description": "[ESTREIA]Há corpos que se cruzam todos os dias sem verdadeiramente se encontrarem. E se a dança pudesse criar um espaço onde cada gesto conta?",
       "category": "Dança",
       "category_normalized": "dança",
-      "display_time": "15:00"
+      "display_time": "Todo o dia"
     }
   },
   {
@@ -586,7 +571,7 @@
   },
   {
     "title": "Dêem-me um Príncipe!",
-    "start": "2027-03-20",
+    "start": "2027-03-20T16:00:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/deem-me-um-principe/",
     "source": "teatro",
     "extendedProps": {
@@ -596,7 +581,7 @@
       "description": "[ESTREIA]Inspirado n’O Príncipe Nabo de Ilse Losa, Dêem-me um Príncipe! divaga sobre os absurdos da procura pelo par amoroso perfeito nos dias contemporâneos e as desilusões que daí advêm.",
       "category": "Multidisciplinar",
       "category_normalized": "outros",
-      "display_time": "Todo o dia"
+      "display_time": "16:00"
     }
   },
   {
@@ -751,7 +736,7 @@
   },
   {
     "title": "Entre outras coisas, a pereira e o real",
-    "start": "2027-04-09T21:30:00",
+    "start": "2026-04-09",
     "url": "https://www.teatroaveirense.pt/pt/evento/entre-outras-coisas-a-pereira-e-o-real/",
     "source": "teatro",
     "extendedProps": {
@@ -761,12 +746,12 @@
       "description": "A partir dos olhares e das propostas de um conjunto de pessoas de origens, idades e disciplinas diversas, Sílvia Real e Miguel Pereira apresentam a sua nova criação, com a urgência de dizer alguma coisa em palco.",
       "category": "Dança",
       "category_normalized": "dança",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "Festival Termómetro",
-    "start": "2027-04-14T21:30:00",
+    "start": "2026-04-14",
     "url": "https://www.teatroaveirense.pt/pt/evento/festival-termometro-bla/",
     "source": "teatro",
     "extendedProps": {
@@ -776,7 +761,7 @@
       "description": "Criado em 1994 pelo radialista Fernando Alvim, o Festival Termómetro chega à sua 31.ª edição, afirmando-se como um dos mais antigos e ativos festivais portugueses.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
@@ -886,7 +871,7 @@
   },
   {
     "title": "6ª Bienal Reencontros de Música Contemporânea",
-    "start": "2026-04-29",
+    "start": "2027-04-29",
     "url": "https://www.teatroaveirense.pt/pt/evento/6-bienal-reencontros-de-musica-contemporanea/",
     "source": "teatro",
     "extendedProps": {
@@ -961,19 +946,6 @@
   },
   {
     "title": "Dune - Duna: Parte Três",
-    "start": "2026-12-21",
-    "url": "https://cinecartaz.publico.pt/filme/dune-duna-parte-dois-416215",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/825125?tp=KM",
-      "display_time": "13:10, 16:40, 20:20, 23:40 (ATMOS)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Dune - Duna: Parte Três",
     "start": "2026-12-22",
     "url": "https://cinecartaz.publico.pt/filme/dune-duna-parte-dois-416215",
     "source": "cinema",
@@ -1000,19 +972,6 @@
   },
   {
     "title": "Vingadores: Doomsday",
-    "start": "2026-12-21",
-    "url": "https://cinecartaz.publico.pt/filme/vingadores-doomsday-416214",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/825059?tp=KM",
-      "display_time": "14:50, 18:30, 22:00, 23:30 | 13:30, 17:10, 20:50 (ATMOS)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Vingadores: Doomsday",
     "start": "2026-12-22",
     "url": "https://cinecartaz.publico.pt/filme/vingadores-doomsday-416214",
     "source": "cinema",
@@ -1039,19 +998,6 @@
   },
   {
     "title": "Astérix: O Reino da Núbia",
-    "start": "2026-12-21",
-    "url": "https://cinecartaz.publico.pt/filme/asterix-reino-nubia-416193",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824801?tp=KM",
-      "display_time": "14:00, 16:50 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Astérix: O Reino da Núbia",
     "start": "2026-12-22",
     "url": "https://cinecartaz.publico.pt/filme/asterix-reino-nubia-416193",
     "source": "cinema",
@@ -1078,19 +1024,6 @@
   },
   {
     "title": "Os Novos Sogros do Pior",
-    "start": "2026-12-21",
-    "url": "https://cinecartaz.publico.pt/filme/novos-sogros-pior-416192",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824920?tp=KM",
-      "display_time": "19:10, 21:40, 00:10",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Os Novos Sogros do Pior",
     "start": "2026-12-22",
     "url": "https://cinecartaz.publico.pt/filme/novos-sogros-pior-416192",
     "source": "cinema",
@@ -1117,19 +1050,6 @@
   },
   {
     "title": "Hexe - O Reino da Magia",
-    "start": "2026-12-21",
-    "url": "https://cinecartaz.publico.pt/filme/hexe-reino-magia-416189",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824797?tp=KM",
-      "display_time": "13:20, 16:10, 18:55 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Hexe - O Reino da Magia",
     "start": "2026-12-22",
     "url": "https://cinecartaz.publico.pt/filme/hexe-reino-magia-416189",
     "source": "cinema",
@@ -1156,19 +1076,6 @@
   },
   {
     "title": "The Hunger Games: Amanhecer na Ceifa",
-    "start": "2026-12-21",
-    "url": "https://cinecartaz.publico.pt/filme/the-hunger-games-amanhecer-ceifa-416111",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824766?tp=KM",
-      "display_time": "13:00, 16:30, 20:05",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "The Hunger Games: Amanhecer na Ceifa",
     "start": "2026-12-22",
     "url": "https://cinecartaz.publico.pt/filme/the-hunger-games-amanhecer-ceifa-416111",
     "source": "cinema",
@@ -1188,19 +1095,6 @@
     "extendedProps": {
       "image": "https://imagens.publicocdn.com/imagens.aspx/824766?tp=KM",
       "display_time": "13:00, 16:30, 20:05",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Ebenezer - Um Conto de Natal",
-    "start": "2026-12-21",
-    "url": "https://cinecartaz.publico.pt/filme/ebenezer-conto-natal-416105",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824568?tp=KM",
-      "display_time": "22:20",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
@@ -1249,7 +1143,7 @@
   },
   {
     "title": "Clube dos Poetas Mortos",
-    "start": "2026-04-10T21:30:00",
+    "start": "2026-04-09T21:30:00",
     "url": "https://www.23milhas.pt/evento/2027-clube-dos-poetas-mortos/",
     "source": "23milhas",
     "extendedProps": {
