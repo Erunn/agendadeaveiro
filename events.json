@@ -1,7 +1,7 @@
 [
   {
     "title": "Concerto de Ano Novo",
-    "start": "2027-01-01T18:00:00",
+    "start": "2027-01-01",
     "url": "https://www.teatroaveirense.pt/pt/evento/concerto-de-ano-novo/",
     "source": "teatro",
     "extendedProps": {
@@ -11,22 +11,7 @@
       "description": "[ESGOTADO]A Orquestra das Beiras dá as boas-vindas ao novo ano com um concerto festivo, repleto de elegância, brilho e boa disposição.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "18:00"
-    }
-  },
-  {
-    "title": "Concerto de Ano Novo",
-    "start": "2027-01-02T21:30:00",
-    "url": "https://www.teatroaveirense.pt/pt/evento/concerto-de-ano-novo/",
-    "source": "teatro",
-    "extendedProps": {
-      "umbrella": "Com Sílvia Sequeira e Pedro Rodrigues / Henrique Constância, Direção Musical",
-      "image": "https://www.teatroaveirense.pt/imagens/eventos/concerto-de-ano-novo-com-silvia-sequeira-e-pedro-rodrigues-henrique-constancia-direcao-musical_img6b29035049329.jpg",
-      "source": "teatro",
-      "description": "[ESGOTADO]A Orquestra das Beiras dá as boas-vindas ao novo ano com um concerto festivo, repleto de elegância, brilho e boa disposição.",
-      "category": "Música",
-      "category_normalized": "música",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
@@ -61,7 +46,7 @@
   },
   {
     "title": "Quebra-Cabeças",
-    "start": "2027-01-15",
+    "start": "2027-01-15T14:00:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/quebra-cabecas-v/",
     "source": "teatro",
     "extendedProps": {
@@ -71,7 +56,7 @@
       "description": "Sessão para público escolar.",
       "category": "Dança",
       "category_normalized": "dança",
-      "display_time": "Todo o dia"
+      "display_time": "14:00"
     }
   },
   {
@@ -91,7 +76,7 @@
   },
   {
     "title": "Noite e Dia",
-    "start": "2027-01-19",
+    "start": "2027-01-19T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/noite-e-dia/",
     "source": "teatro",
     "extendedProps": {
@@ -101,12 +86,12 @@
       "description": "Um filme de Tina Gharavi.",
       "category": "Cinema",
       "category_normalized": "cinema",
-      "display_time": "Todo o dia"
+      "display_time": "21:30"
     }
   },
   {
     "title": "Andy Sheppard Trio",
-    "start": "2027-01-20T21:30:00",
+    "start": "2027-01-20",
     "url": "https://www.teatroaveirense.pt/pt/evento/andy-sheppard-trio/",
     "source": "teatro",
     "extendedProps": {
@@ -116,12 +101,12 @@
       "description": "O mais recente disco do saxofonista Andy Sheppard, “Salt Catchers”, conta com a pianista italiana Rita Marcotulli e o contrabaixista francês Michel Benita.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "Bokor",
-    "start": "2027-01-21T22:00:00",
+    "start": "2027-01-21",
     "url": "https://www.teatroaveirense.pt/pt/evento/bokor/",
     "source": "teatro",
     "extendedProps": {
@@ -131,12 +116,12 @@
       "description": "Bokor apresenta o seu novo EP \"naive\" onde se incluem os singles “Cancela” e “Ia Em Paz”.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "22:00"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "Clareira",
-    "start": "2027-01-23T15:00:00",
+    "start": "2026-12-26",
     "url": "https://www.teatroaveirense.pt/pt/evento/clareira/",
     "source": "teatro",
     "extendedProps": {
@@ -146,57 +131,12 @@
       "description": "Projeto de comunidade que parte da poesia para criar um espaço de pesquisa, experimentação e criação.",
       "category": "Poesia",
       "category_normalized": "outros",
-      "display_time": "15:00"
-    }
-  },
-  {
-    "title": "Clareira",
-    "start": "2027-02-20T15:00:00",
-    "url": "https://www.teatroaveirense.pt/pt/evento/clareira/",
-    "source": "teatro",
-    "extendedProps": {
-      "umbrella": "Pedro Lamares",
-      "image": "https://www.teatroaveirense.pt/imagens/eventos/clareira-pedro-lameiro_img6b2161b30a134.jpg",
-      "source": "teatro",
-      "description": "Projeto de comunidade que parte da poesia para criar um espaço de pesquisa, experimentação e criação.",
-      "category": "Poesia",
-      "category_normalized": "outros",
-      "display_time": "15:00"
-    }
-  },
-  {
-    "title": "Clareira",
-    "start": "2027-03-06T15:00:00",
-    "url": "https://www.teatroaveirense.pt/pt/evento/clareira/",
-    "source": "teatro",
-    "extendedProps": {
-      "umbrella": "Pedro Lamares",
-      "image": "https://www.teatroaveirense.pt/imagens/eventos/clareira-pedro-lameiro_img6b2161b30a134.jpg",
-      "source": "teatro",
-      "description": "Projeto de comunidade que parte da poesia para criar um espaço de pesquisa, experimentação e criação.",
-      "category": "Poesia",
-      "category_normalized": "outros",
-      "display_time": "15:00"
-    }
-  },
-  {
-    "title": "Clareira",
-    "start": "2027-04-17T15:00:00",
-    "url": "https://www.teatroaveirense.pt/pt/evento/clareira/",
-    "source": "teatro",
-    "extendedProps": {
-      "umbrella": "Pedro Lamares",
-      "image": "https://www.teatroaveirense.pt/imagens/eventos/clareira-pedro-lameiro_img6b2161b30a134.jpg",
-      "source": "teatro",
-      "description": "Projeto de comunidade que parte da poesia para criar um espaço de pesquisa, experimentação e criação.",
-      "category": "Poesia",
-      "category_normalized": "outros",
-      "display_time": "15:00"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "Minotauro",
-    "start": "2027-01-26T21:30:00",
+    "start": "2027-01-26",
     "url": "https://www.teatroaveirense.pt/pt/evento/minotauro/",
     "source": "teatro",
     "extendedProps": {
@@ -206,7 +146,7 @@
       "description": "Um filme de Andrey Zvyagintsev.",
       "category": "Cinema",
       "category_normalized": "cinema",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
@@ -226,7 +166,7 @@
   },
   {
     "title": "A Re(invenção) dos GNR",
-    "start": "2027-01-29",
+    "start": "2027-01-29T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/a-reinvencao-dos-gnr/",
     "source": "teatro",
     "extendedProps": {
@@ -236,12 +176,12 @@
       "description": "A propósito dos 45 anos dos GNR, o compositor Luís Figueiredo, o Oniros Ensemble e a cantora Patrícia Relvas reinventam e reinterpretam alguns temas dos primeiros discos da banda.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "Todo o dia"
+      "display_time": "21:30"
     }
   },
   {
     "title": "O Calor do Lar",
-    "start": "2027-02-05",
+    "start": "2027-02-05T14:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/o-calor-do-lar-v/",
     "source": "teatro",
     "extendedProps": {
@@ -251,12 +191,12 @@
       "description": "Sessão para público escolar.",
       "category": "Teatro",
       "category_normalized": "teatro",
-      "display_time": "Todo o dia"
+      "display_time": "14:30"
     }
   },
   {
     "title": "O Calor do Lar",
-    "start": "2027-02-05",
+    "start": "2027-02-05T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/o-calor-do-lar/",
     "source": "teatro",
     "extendedProps": {
@@ -266,12 +206,12 @@
       "description": "[ESTREIA]Maria, São e Antónia - três irmãs a caminho da terceira idade, partilham a responsabilidade de cuidar da sua mãe cega. O que acontece quando o medo de perder a mãe é tão grande quanto a vontade de se ver livre dela?",
       "category": "Teatro",
       "category_normalized": "teatro",
-      "display_time": "Todo o dia"
+      "display_time": "21:30"
     }
   },
   {
     "title": "Songs of Seeking e Fragmentos de Viagens",
-    "start": "2027-02-06",
+    "start": "2027-02-06T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/songs-of-seeking-e-fragmentos-de-viagens/",
     "source": "teatro",
     "extendedProps": {
@@ -281,12 +221,12 @@
       "description": "Projeto musical que acompanha as jornadas de Tomás e Sofia em busca de liberdade e autoconhecimento, cruzando canções, sonhos e histórias de transformação.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "Todo o dia"
+      "display_time": "21:30"
     }
   },
   {
     "title": "Música na Escola 2027",
-    "start": "2027-02-07",
+    "start": "2027-02-07T16:00:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/musica-na-escola-2027/",
     "source": "teatro",
     "extendedProps": {
@@ -296,12 +236,12 @@
       "description": "Na edição de 2027 a Orquestra das Beiras apresenta “Pedro e o Lobo”, de Sergei Prokofiev.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "Todo o dia"
+      "display_time": "16:00"
     }
   },
   {
     "title": "Picas",
-    "start": "2027-02-11",
+    "start": "2027-02-11T22:00:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/picas/",
     "source": "teatro",
     "extendedProps": {
@@ -311,12 +251,12 @@
       "description": "Com formação em Jazz pelo Hot Clube de Portugal, Picas tem vindo a construir uma identidade própria no universo indie pop.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "Todo o dia"
+      "display_time": "22:00"
     }
   },
   {
     "title": "Cucu!",
-    "start": "2027-02-13",
+    "start": "2027-02-13T16:00:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/cucu/",
     "source": "teatro",
     "extendedProps": {
@@ -326,7 +266,22 @@
       "description": "Visita-guiada lúdica e encenada ao Teatro Aveirense destinada a todos os públicos.",
       "category": "Visita Encenada",
       "category_normalized": "outros",
-      "display_time": "Todo o dia"
+      "display_time": "16:00"
+    }
+  },
+  {
+    "title": "Cucu!",
+    "start": "2027-02-14T11:00:00",
+    "url": "https://www.teatroaveirense.pt/pt/evento/cucu/",
+    "source": "teatro",
+    "extendedProps": {
+      "umbrella": "Ricardo Falcão",
+      "image": "https://www.teatroaveirense.pt/imagens/eventos/cucu-ricardo-falcao_img6b216381413ae.jpg",
+      "source": "teatro",
+      "description": "Visita-guiada lúdica e encenada ao Teatro Aveirense destinada a todos os públicos.",
+      "category": "Visita Encenada",
+      "category_normalized": "outros",
+      "display_time": "11:00"
     }
   },
   {
@@ -436,7 +391,7 @@
   },
   {
     "title": "Corpos em Comum",
-    "start": "2027-02-28",
+    "start": "2027-02-28T15:00:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/corpos-em-comum/",
     "source": "teatro",
     "extendedProps": {
@@ -446,7 +401,7 @@
       "description": "[ESTREIA]Há corpos que se cruzam todos os dias sem verdadeiramente se encontrarem. E se a dança pudesse criar um espaço onde cada gesto conta?",
       "category": "Dança",
       "category_normalized": "dança",
-      "display_time": "Todo o dia"
+      "display_time": "15:00"
     }
   },
   {
@@ -481,7 +436,7 @@
   },
   {
     "title": "Mães Solteiras",
-    "start": "2027-03-11T22:00:00",
+    "start": "2027-03-11",
     "url": "https://www.teatroaveirense.pt/pt/evento/maes-solteiras/",
     "source": "teatro",
     "extendedProps": {
@@ -491,12 +446,12 @@
       "description": "Mães Solteiras apresentam o seu segundo álbum \"Puxa-Vida\", entre o punk e o hardcore.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "22:00"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "João Barreto Trio",
-    "start": "2027-03-17T21:30:00",
+    "start": "2027-03-17",
     "url": "https://www.teatroaveirense.pt/pt/evento/joao-barreto-trio/",
     "source": "teatro",
     "extendedProps": {
@@ -506,12 +461,12 @@
       "description": "O jovem pianista e compositor João Berreto apresenta o seu álbum de estreia Travessia, com Duarte Júlio no contrabaixo e João Araújo na bateria.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "Mulheres com H Grande",
-    "start": "2027-03-18T21:30:00",
+    "start": "2027-03-18",
     "url": "https://www.teatroaveirense.pt/pt/evento/mulheres-com-h-grande/",
     "source": "teatro",
     "extendedProps": {
@@ -521,7 +476,7 @@
       "description": "Um espetáculo de Michelle Cascais, Bruna Cunha e Beatriz Magano que coloca as relações humanas, as expectativas, os desafios e as contradições do quotidiano no centro da conversa.",
       "category": "Stand Up",
       "category_normalized": "outros",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
@@ -541,7 +496,7 @@
   },
   {
     "title": "Dêem-me um Príncipe!",
-    "start": "2027-03-20T16:00:00",
+    "start": "2027-03-20",
     "url": "https://www.teatroaveirense.pt/pt/evento/deem-me-um-principe/",
     "source": "teatro",
     "extendedProps": {
@@ -551,12 +506,12 @@
       "description": "[ESTREIA]Inspirado n’O Príncipe Nabo de Ilse Losa, Dêem-me um Príncipe! divaga sobre os absurdos da procura pelo par amoroso perfeito nos dias contemporâneos e as desilusões que daí advêm.",
       "category": "Multidisciplinar",
       "category_normalized": "outros",
-      "display_time": "16:00"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "Quando menos se espera",
-    "start": "2027-03-23T21:30:00",
+    "start": "2027-03-23",
     "url": "https://www.teatroaveirense.pt/pt/evento/quando-menos-se-espera/",
     "source": "teatro",
     "extendedProps": {
@@ -566,57 +521,12 @@
       "description": "Quando menos se espera... tudo pode acontecer! Este é o ponto de partida para uma das maiores comédias dos próximos tempos!",
       "category": "Teatro",
       "category_normalized": "teatro",
-      "display_time": "21:30"
-    }
-  },
-  {
-    "title": "Quando menos se espera",
-    "start": "2027-03-24T21:30:00",
-    "url": "https://www.teatroaveirense.pt/pt/evento/quando-menos-se-espera/",
-    "source": "teatro",
-    "extendedProps": {
-      "umbrella": "Miguel Falabella",
-      "image": "https://www.teatroaveirense.pt/imagens/eventos/quando-menos-se-espera-miguel-falabella_img6b104031eef80.jpg",
-      "source": "teatro",
-      "description": "Quando menos se espera... tudo pode acontecer! Este é o ponto de partida para uma das maiores comédias dos próximos tempos!",
-      "category": "Teatro",
-      "category_normalized": "teatro",
-      "display_time": "21:30"
-    }
-  },
-  {
-    "title": "Quando menos se espera",
-    "start": "2027-03-25T21:30:00",
-    "url": "https://www.teatroaveirense.pt/pt/evento/quando-menos-se-espera/",
-    "source": "teatro",
-    "extendedProps": {
-      "umbrella": "Miguel Falabella",
-      "image": "https://www.teatroaveirense.pt/imagens/eventos/quando-menos-se-espera-miguel-falabella_img6b104031eef80.jpg",
-      "source": "teatro",
-      "description": "Quando menos se espera... tudo pode acontecer! Este é o ponto de partida para uma das maiores comédias dos próximos tempos!",
-      "category": "Teatro",
-      "category_normalized": "teatro",
-      "display_time": "21:30"
-    }
-  },
-  {
-    "title": "Quando menos se espera",
-    "start": "2027-03-26T21:30:00",
-    "url": "https://www.teatroaveirense.pt/pt/evento/quando-menos-se-espera/",
-    "source": "teatro",
-    "extendedProps": {
-      "umbrella": "Miguel Falabella",
-      "image": "https://www.teatroaveirense.pt/imagens/eventos/quando-menos-se-espera-miguel-falabella_img6b104031eef80.jpg",
-      "source": "teatro",
-      "description": "Quando menos se espera... tudo pode acontecer! Este é o ponto de partida para uma das maiores comédias dos próximos tempos!",
-      "category": "Teatro",
-      "category_normalized": "teatro",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "Férias no Teatro",
-    "start": "2027-03-30T09:00:00",
+    "start": "2027-03-30",
     "url": "https://www.teatroaveirense.pt/pt/evento/ferias-no-teatro/",
     "source": "teatro",
     "extendedProps": {
@@ -626,57 +536,12 @@
       "description": "Nesta Páscoa o Teatro Aveirense convida as crianças a viver dias de descoberta, criatividade e partilha!",
       "category": "Multidisciplinar",
       "category_normalized": "outros",
-      "display_time": "09:00 / 17:00"
-    }
-  },
-  {
-    "title": "Férias no Teatro",
-    "start": "2027-03-31T09:00:00",
-    "url": "https://www.teatroaveirense.pt/pt/evento/ferias-no-teatro/",
-    "source": "teatro",
-    "extendedProps": {
-      "umbrella": "Um tempo para criar, imaginar e explorar",
-      "image": "https://www.teatroaveirense.pt/imagens/eventos/ferias-no-teatro-um-tempo-para-criar-imaginar-e-explorar_img6b11553d2d038.jpg",
-      "source": "teatro",
-      "description": "Nesta Páscoa o Teatro Aveirense convida as crianças a viver dias de descoberta, criatividade e partilha!",
-      "category": "Multidisciplinar",
-      "category_normalized": "outros",
-      "display_time": "09:00 / 17:00"
-    }
-  },
-  {
-    "title": "Férias no Teatro",
-    "start": "2027-04-01T09:00:00",
-    "url": "https://www.teatroaveirense.pt/pt/evento/ferias-no-teatro/",
-    "source": "teatro",
-    "extendedProps": {
-      "umbrella": "Um tempo para criar, imaginar e explorar",
-      "image": "https://www.teatroaveirense.pt/imagens/eventos/ferias-no-teatro-um-tempo-para-criar-imaginar-e-explorar_img6b11553d2d038.jpg",
-      "source": "teatro",
-      "description": "Nesta Páscoa o Teatro Aveirense convida as crianças a viver dias de descoberta, criatividade e partilha!",
-      "category": "Multidisciplinar",
-      "category_normalized": "outros",
-      "display_time": "09:00 / 17:00"
-    }
-  },
-  {
-    "title": "Férias no Teatro",
-    "start": "2027-04-02T09:00:00",
-    "url": "https://www.teatroaveirense.pt/pt/evento/ferias-no-teatro/",
-    "source": "teatro",
-    "extendedProps": {
-      "umbrella": "Um tempo para criar, imaginar e explorar",
-      "image": "https://www.teatroaveirense.pt/imagens/eventos/ferias-no-teatro-um-tempo-para-criar-imaginar-e-explorar_img6b11553d2d038.jpg",
-      "source": "teatro",
-      "description": "Nesta Páscoa o Teatro Aveirense convida as crianças a viver dias de descoberta, criatividade e partilha!",
-      "category": "Multidisciplinar",
-      "category_normalized": "outros",
-      "display_time": "09:00 / 17:00"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "Wim Mertens",
-    "start": "2027-04-04T21:30:00",
+    "start": "2026-04-04",
     "url": "https://www.teatroaveirense.pt/pt/evento/wim-mertens/",
     "source": "teatro",
     "extendedProps": {
@@ -686,12 +551,12 @@
       "description": "Wim Mertens regressa aos palcos com uma nova digressão a solo, num espetáculo intimista em que o piano e a voz assumem todo o protagonismo.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "Maria Carvalho Quinteto",
-    "start": "2027-04-07T21:30:00",
+    "start": "2026-04-07",
     "url": "https://www.teatroaveirense.pt/pt/evento/maria-carvalho-quinteto/",
     "source": "teatro",
     "extendedProps": {
@@ -701,12 +566,12 @@
       "description": "“Margem” é o disco de estreia da baterista Maria Carvalho, um trabalho que explora a música de José Mário Branco.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "Entre outras coisas, a pereira e o real",
-    "start": "2027-04-09T21:30:00",
+    "start": "2026-04-09",
     "url": "https://www.teatroaveirense.pt/pt/evento/entre-outras-coisas-a-pereira-e-o-real/",
     "source": "teatro",
     "extendedProps": {
@@ -716,12 +581,12 @@
       "description": "A partir dos olhares e das propostas de um conjunto de pessoas de origens, idades e disciplinas diversas, Sílvia Real e Miguel Pereira apresentam a sua nova criação, com a urgência de dizer alguma coisa em palco.",
       "category": "Dança",
       "category_normalized": "dança",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "Festival Termómetro",
-    "start": "2027-04-14T21:30:00",
+    "start": "2026-04-14",
     "url": "https://www.teatroaveirense.pt/pt/evento/festival-termometro-bla/",
     "source": "teatro",
     "extendedProps": {
@@ -731,12 +596,12 @@
       "description": "Criado em 1994 pelo radialista Fernando Alvim, o Festival Termómetro chega à sua 31.ª edição, afirmando-se como um dos mais antigos e ativos festivais portugueses.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "A Dança que nos move",
-    "start": "2027-04-15T18:00:00",
+    "start": "2026-04-15",
     "url": "https://www.teatroaveirense.pt/pt/evento/a-danca-que-nos-move-x/",
     "source": "teatro",
     "extendedProps": {
@@ -746,12 +611,12 @@
       "description": "Conversa inserida no ciclo temático A Dança que nos move com Olga Roriz e Daniel Tércio.",
       "category": "Conversa",
       "category_normalized": "outros",
-      "display_time": "18:00"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "O mundo inteiro à espera",
-    "start": "2027-04-17T21:30:00",
+    "start": "2026-04-17",
     "url": "https://www.teatroaveirense.pt/pt/evento/o-mundo-inteiro-a-espera/",
     "source": "teatro",
     "extendedProps": {
@@ -761,12 +626,12 @@
       "description": "A nova criação de Olga Roriz,O Mundo Inteiro à Espera, reflete sobre a aceleração do mundo contemporâneo, a solidão e a perda de empatia, propondo a pausa, o silêncio e a errância como formas de resistência.",
       "category": "Dança",
       "category_normalized": "dança",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "Precópio",
-    "start": "2027-04-20T10:30:00",
+    "start": "2026-04-20",
     "url": "https://www.teatroaveirense.pt/pt/evento/precopio-x-red-cloud-teatro-de-marionetas/",
     "source": "teatro",
     "extendedProps": {
@@ -776,7 +641,7 @@
       "description": "Sessão para público escolar.",
       "category": "Teatro de Marionetas",
       "category_normalized": "teatro",
-      "display_time": "10:30 / 14:30"
+      "display_time": "Todo o dia"
     }
   },
   {
@@ -811,7 +676,7 @@
   },
   {
     "title": "Constituição Sonora",
-    "start": "2027-04-25T18:00:00",
+    "start": "2026-04-25",
     "url": "https://www.teatroaveirense.pt/pt/evento/constituicao-sonora/",
     "source": "teatro",
     "extendedProps": {
@@ -821,7 +686,7 @@
       "description": "[ESTREIA]“Constituição Sonora: Três Andamentos para um País” é um projeto artístico multidisciplinar que assinala os 50 anos da Constituição da República Portuguesa através da criação de uma obra original para banda sinfónica.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "18:00"
+      "display_time": "Todo o dia"
     }
   },
   {
@@ -856,7 +721,7 @@
   },
   {
     "title": "Pas de Deux",
-    "start": "2027-04-29T13:30:00",
+    "start": "2026-04-29",
     "url": "https://www.teatroaveirense.pt/pt/evento/pas-de-deux/",
     "source": "teatro",
     "extendedProps": {
@@ -866,27 +731,12 @@
       "description": "A instalação artística Pas de Deux reúne retratos de pessoas de Aveiro e da relação que cada uma tem com a dança.",
       "category": "Instalação",
       "category_normalized": "outros",
-      "display_time": "13:30 / 18:30"
-    }
-  },
-  {
-    "title": "Pas de Deux",
-    "start": "2027-05-31T13:30:00",
-    "url": "https://www.teatroaveirense.pt/pt/evento/pas-de-deux/",
-    "source": "teatro",
-    "extendedProps": {
-      "umbrella": "João Garcia Neto/\r\nCiclo temático A Dança que nos move",
-      "image": "https://www.teatroaveirense.pt/imagens/eventos/pas-de-deux-joao-garcia-neto-ciclo-tematico-a-danca-que-nos-move_img6b11400a2ace9.jpg",
-      "source": "teatro",
-      "description": "A instalação artística Pas de Deux reúne retratos de pessoas de Aveiro e da relação que cada uma tem com a dança.",
-      "category": "Instalação",
-      "category_normalized": "outros",
-      "display_time": "13:30 / 18:30"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "Repetir o suficiente até não me esquecer",
-    "start": "2026-04-29",
+    "start": "2027-04-29T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/repetir-o-suficiente-ate-nao-me-esquecer/",
     "source": "teatro",
     "extendedProps": {
@@ -896,7 +746,7 @@
       "description": "[ESTREIA]Repetir o suficiente até não me esquecer é um dueto coreográfico interpretado por dois performers com formas distintas de habitar o corpo e a linguagem: um corpo normativo, Ricardo Machado, e um corpo não normativo, Nelson Moniz, performer com paralisia cerebral.",
       "category": "Dança",
       "category_normalized": "dança",
-      "display_time": "Todo o dia"
+      "display_time": "21:30"
     }
   },
   {
