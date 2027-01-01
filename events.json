@@ -46,7 +46,7 @@
   },
   {
     "title": "Além do Horizonte - A Travessia",
-    "start": "2027-01-12T21:30:00",
+    "start": "2027-01-12",
     "url": "https://www.teatroaveirense.pt/pt/evento/alem-do-horizonte-a-travessia/",
     "source": "teatro",
     "extendedProps": {
@@ -56,7 +56,7 @@
       "description": "Um filme de Fernando Vendrell.",
       "category": "Cinema",
       "category_normalized": "cinema",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
@@ -91,7 +91,7 @@
   },
   {
     "title": "Noite e Dia",
-    "start": "2027-01-19",
+    "start": "2027-01-19T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/noite-e-dia/",
     "source": "teatro",
     "extendedProps": {
@@ -101,12 +101,12 @@
       "description": "Um filme de Tina Gharavi.",
       "category": "Cinema",
       "category_normalized": "cinema",
-      "display_time": "Todo o dia"
+      "display_time": "21:30"
     }
   },
   {
     "title": "Andy Sheppard Trio",
-    "start": "2027-01-20",
+    "start": "2027-01-20T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/andy-sheppard-trio/",
     "source": "teatro",
     "extendedProps": {
@@ -116,7 +116,7 @@
       "description": "O mais recente disco do saxofonista Andy Sheppard, “Salt Catchers”, conta com a pianista italiana Rita Marcotulli e o contrabaixista francês Michel Benita.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "Todo o dia"
+      "display_time": "21:30"
     }
   },
   {
@@ -136,7 +136,7 @@
   },
   {
     "title": "Clareira",
-    "start": "2027-01-23T15:00:00",
+    "start": "2027-01-01",
     "url": "https://www.teatroaveirense.pt/pt/evento/clareira/",
     "source": "teatro",
     "extendedProps": {
@@ -146,52 +146,7 @@
       "description": "Projeto de comunidade que parte da poesia para criar um espaço de pesquisa, experimentação e criação.",
       "category": "Poesia",
       "category_normalized": "outros",
-      "display_time": "15:00"
-    }
-  },
-  {
-    "title": "Clareira",
-    "start": "2027-02-20T15:00:00",
-    "url": "https://www.teatroaveirense.pt/pt/evento/clareira/",
-    "source": "teatro",
-    "extendedProps": {
-      "umbrella": "Pedro Lamares",
-      "image": "https://www.teatroaveirense.pt/imagens/eventos/clareira-pedro-lameiro_img6b2161b30a134.jpg",
-      "source": "teatro",
-      "description": "Projeto de comunidade que parte da poesia para criar um espaço de pesquisa, experimentação e criação.",
-      "category": "Poesia",
-      "category_normalized": "outros",
-      "display_time": "15:00"
-    }
-  },
-  {
-    "title": "Clareira",
-    "start": "2027-03-06T15:00:00",
-    "url": "https://www.teatroaveirense.pt/pt/evento/clareira/",
-    "source": "teatro",
-    "extendedProps": {
-      "umbrella": "Pedro Lamares",
-      "image": "https://www.teatroaveirense.pt/imagens/eventos/clareira-pedro-lameiro_img6b2161b30a134.jpg",
-      "source": "teatro",
-      "description": "Projeto de comunidade que parte da poesia para criar um espaço de pesquisa, experimentação e criação.",
-      "category": "Poesia",
-      "category_normalized": "outros",
-      "display_time": "15:00"
-    }
-  },
-  {
-    "title": "Clareira",
-    "start": "2027-04-17T15:00:00",
-    "url": "https://www.teatroaveirense.pt/pt/evento/clareira/",
-    "source": "teatro",
-    "extendedProps": {
-      "umbrella": "Pedro Lamares",
-      "image": "https://www.teatroaveirense.pt/imagens/eventos/clareira-pedro-lameiro_img6b2161b30a134.jpg",
-      "source": "teatro",
-      "description": "Projeto de comunidade que parte da poesia para criar um espaço de pesquisa, experimentação e criação.",
-      "category": "Poesia",
-      "category_normalized": "outros",
-      "display_time": "15:00"
+      "display_time": "Todo o dia"
     }
   },
   {
@@ -286,7 +241,7 @@
   },
   {
     "title": "Música na Escola 2027",
-    "start": "2027-02-07T16:00:00",
+    "start": "2027-02-07",
     "url": "https://www.teatroaveirense.pt/pt/evento/musica-na-escola-2027/",
     "source": "teatro",
     "extendedProps": {
@@ -296,12 +251,12 @@
       "description": "Na edição de 2027 a Orquestra das Beiras apresenta “Pedro e o Lobo”, de Sergei Prokofiev.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "16:00"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "Picas",
-    "start": "2027-02-11T22:00:00",
+    "start": "2027-02-11",
     "url": "https://www.teatroaveirense.pt/pt/evento/picas/",
     "source": "teatro",
     "extendedProps": {
@@ -311,12 +266,12 @@
       "description": "Com formação em Jazz pelo Hot Clube de Portugal, Picas tem vindo a construir uma identidade própria no universo indie pop.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "22:00"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "Cucu!",
-    "start": "2027-02-13T16:00:00",
+    "start": "2027-02-13",
     "url": "https://www.teatroaveirense.pt/pt/evento/cucu/",
     "source": "teatro",
     "extendedProps": {
@@ -326,27 +281,12 @@
       "description": "Visita-guiada lúdica e encenada ao Teatro Aveirense destinada a todos os públicos.",
       "category": "Visita Encenada",
       "category_normalized": "outros",
-      "display_time": "16:00"
-    }
-  },
-  {
-    "title": "Cucu!",
-    "start": "2027-02-14T11:00:00",
-    "url": "https://www.teatroaveirense.pt/pt/evento/cucu/",
-    "source": "teatro",
-    "extendedProps": {
-      "umbrella": "Ricardo Falcão",
-      "image": "https://www.teatroaveirense.pt/imagens/eventos/cucu-ricardo-falcao_img6b216381413ae.jpg",
-      "source": "teatro",
-      "description": "Visita-guiada lúdica e encenada ao Teatro Aveirense destinada a todos os públicos.",
-      "category": "Visita Encenada",
-      "category_normalized": "outros",
-      "display_time": "11:00"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "Lan Trio",
-    "start": "2027-02-17",
+    "start": "2027-02-17T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/lan-trio/",
     "source": "teatro",
     "extendedProps": {
@@ -356,7 +296,7 @@
       "description": "“Chamas” é o terceiro álbum de estúdio do LAN Trio, um dos grupos mais emblemáticos do jazz europeu contemporâneo.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "Todo o dia"
+      "display_time": "21:30"
     }
   },
   {
@@ -511,7 +451,7 @@
   },
   {
     "title": "Mães Solteiras",
-    "start": "2027-03-11T22:00:00",
+    "start": "2027-03-11",
     "url": "https://www.teatroaveirense.pt/pt/evento/maes-solteiras/",
     "source": "teatro",
     "extendedProps": {
@@ -521,12 +461,12 @@
       "description": "Mães Solteiras apresentam o seu segundo álbum \"Puxa-Vida\", entre o punk e o hardcore.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "22:00"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "João Barreto Trio",
-    "start": "2027-03-17T21:30:00",
+    "start": "2027-03-17",
     "url": "https://www.teatroaveirense.pt/pt/evento/joao-barreto-trio/",
     "source": "teatro",
     "extendedProps": {
@@ -536,12 +476,12 @@
       "description": "O jovem pianista e compositor João Berreto apresenta o seu álbum de estreia Travessia, com Duarte Júlio no contrabaixo e João Araújo na bateria.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "Mulheres com H Grande",
-    "start": "2027-03-18T21:30:00",
+    "start": "2027-03-18",
     "url": "https://www.teatroaveirense.pt/pt/evento/mulheres-com-h-grande/",
     "source": "teatro",
     "extendedProps": {
@@ -551,12 +491,12 @@
       "description": "Um espetáculo de Michelle Cascais, Bruna Cunha e Beatriz Magano que coloca as relações humanas, as expectativas, os desafios e as contradições do quotidiano no centro da conversa.",
       "category": "Stand Up",
       "category_normalized": "outros",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "Dêem-me um Príncipe!",
-    "start": "2027-03-19",
+    "start": "2027-03-19T10:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/deem-me-um-principe-v/",
     "source": "teatro",
     "extendedProps": {
@@ -566,7 +506,7 @@
       "description": "Sessão para público escolar.",
       "category": "Multidisciplinar",
       "category_normalized": "outros",
-      "display_time": "Todo o dia"
+      "display_time": "10:30 / 14:30"
     }
   },
   {
@@ -781,7 +721,7 @@
   },
   {
     "title": "O mundo inteiro à espera",
-    "start": "2027-04-17T21:30:00",
+    "start": "2027-04-17",
     "url": "https://www.teatroaveirense.pt/pt/evento/o-mundo-inteiro-a-espera/",
     "source": "teatro",
     "extendedProps": {
@@ -791,12 +731,12 @@
       "description": "A nova criação de Olga Roriz,O Mundo Inteiro à Espera, reflete sobre a aceleração do mundo contemporâneo, a solidão e a perda de empatia, propondo a pausa, o silêncio e a errância como formas de resistência.",
       "category": "Dança",
       "category_normalized": "dança",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
     "title": "Precópio",
-    "start": "2027-04-20T10:30:00",
+    "start": "2027-04-20",
     "url": "https://www.teatroaveirense.pt/pt/evento/precopio-x-red-cloud-teatro-de-marionetas/",
     "source": "teatro",
     "extendedProps": {
@@ -806,7 +746,7 @@
       "description": "Sessão para público escolar.",
       "category": "Teatro de Marionetas",
       "category_normalized": "teatro",
-      "display_time": "10:30 / 14:30"
+      "display_time": "Todo o dia"
     }
   },
   {
@@ -856,7 +796,7 @@
   },
   {
     "title": "Benjamin Clementine",
-    "start": "2026-04-28",
+    "start": "2027-04-28T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/benjamin-clementine/",
     "source": "teatro",
     "extendedProps": {
@@ -866,12 +806,12 @@
       "description": "Uma oportunidade de viver de perto o trabalho ao vivo de Clementine: pessoal, espontâneo e intransigente.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "Todo o dia"
+      "display_time": "21:30"
     }
   },
   {
     "title": "6ª Bienal Reencontros de Música Contemporânea",
-    "start": "2026-04-29",
+    "start": "2027-04-29",
     "url": "https://www.teatroaveirense.pt/pt/evento/6-bienal-reencontros-de-musica-contemporanea/",
     "source": "teatro",
     "extendedProps": {
@@ -945,468 +885,65 @@
     }
   },
   {
-    "title": "Jumanji: Mundo Aberto",
-    "start": "2027-01-02",
-    "url": "https://cinecartaz.publico.pt/filme/jumanji-mundo-aberto-416219",
+    "title": "Werwulf",
+    "start": "2027-01-06",
+    "url": "https://cinecartaz.publico.pt/filme/werwulf-416337",
     "source": "cinema",
     "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/825060?tp=KM",
-      "display_time": "12:30, 15:20, 18:10, 21:10, 24:00",
+      "image": "https://imagens.publicocdn.com/imagens.aspx/825256?tp=KM",
+      "display_time": "21:20, 00:05",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
     }
   },
   {
-    "title": "Jumanji: Mundo Aberto",
-    "start": "2027-01-03",
-    "url": "https://cinecartaz.publico.pt/filme/jumanji-mundo-aberto-416219",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/825060?tp=KM",
-      "display_time": "12:30, 15:20, 18:10, 21:10, 24:00",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Jumanji: Mundo Aberto",
-    "start": "2027-01-04",
-    "url": "https://cinecartaz.publico.pt/filme/jumanji-mundo-aberto-416219",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/825060?tp=KM",
-      "display_time": "12:30, 15:20, 18:10, 21:10, 24:00",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Jumanji: Mundo Aberto",
+    "title": "Nosferatu",
     "start": "2027-01-05",
-    "url": "https://cinecartaz.publico.pt/filme/jumanji-mundo-aberto-416219",
+    "url": "https://cinecartaz.publico.pt/filme/nosferatu-412916",
     "source": "cinema",
     "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/825060?tp=KM",
-      "display_time": "12:30, 15:20, 18:10, 21:10, 24:00",
+      "image": "https://imagens.publicocdn.com/imagens.aspx/812046?tp=KM",
+      "display_time": "21:20",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
     }
   },
   {
-    "title": "Jumanji: Mundo Aberto",
-    "start": "2027-01-06",
-    "url": "https://cinecartaz.publico.pt/filme/jumanji-mundo-aberto-416219",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/825060?tp=KM",
-      "display_time": "12:30, 15:20, 18:10, 21:10, 24:00",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Jumanji: Mundo Aberto",
-    "start": "2026-12-31",
-    "url": "https://cinecartaz.publico.pt/filme/jumanji-mundo-aberto-416219",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/825060?tp=KM",
-      "display_time": "12:30, 15:20",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Angry Birds 3: O Filme",
+    "title": "O Homem do Norte",
     "start": "2027-01-04",
-    "url": "https://cinecartaz.publico.pt/filme/angry-birds-3-filme-416218",
+    "url": "https://cinecartaz.publico.pt/filme/o-homem-do-norte-407788",
     "source": "cinema",
     "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/825092?tp=KM",
-      "display_time": "13:20, 15:50, 18:20 (VP)",
+      "image": "https://imagens.publicocdn.com/imagens.aspx/778544?tp=KM",
+      "display_time": "21:20",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
     }
   },
   {
-    "title": "Angry Birds 3: O Filme",
-    "start": "2027-01-05",
-    "url": "https://cinecartaz.publico.pt/filme/angry-birds-3-filme-416218",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/825092?tp=KM",
-      "display_time": "13:20, 15:50, 18:20 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Angry Birds 3: O Filme",
-    "start": "2027-01-06",
-    "url": "https://cinecartaz.publico.pt/filme/angry-birds-3-filme-416218",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/825092?tp=KM",
-      "display_time": "13:20, 15:50, 18:20 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Angry Birds 3: O Filme",
-    "start": "2026-12-31",
-    "url": "https://cinecartaz.publico.pt/filme/angry-birds-3-filme-416218",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/825092?tp=KM",
-      "display_time": "10:50, 13:20, 15:50 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Angry Birds 3: O Filme",
-    "start": "2027-01-02",
-    "url": "https://cinecartaz.publico.pt/filme/angry-birds-3-filme-416218",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/825092?tp=KM",
-      "display_time": "10:50, 13:20, 15:50, 18:20 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Angry Birds 3: O Filme",
+    "title": "O Farol",
     "start": "2027-01-03",
-    "url": "https://cinecartaz.publico.pt/filme/angry-birds-3-filme-416218",
+    "url": "https://cinecartaz.publico.pt/filme/o-farol-399703",
     "source": "cinema",
     "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/825092?tp=KM",
-      "display_time": "10:50, 13:20, 15:50, 18:20 (VP)",
+      "image": "https://imagens.publicocdn.com/imagens.aspx/735098?tp=KM",
+      "display_time": "21:20",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
     }
   },
   {
-    "title": "Dune - Duna: Parte Três",
+    "title": "A Bruxa",
     "start": "2027-01-02",
-    "url": "https://cinecartaz.publico.pt/filme/dune-duna-parte-dois-416215",
+    "url": "https://cinecartaz.publico.pt/filme/a-bruxa-408807",
     "source": "cinema",
     "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/825125?tp=KM",
-      "display_time": "13:10, 16:40, 20:20, 23:40 (ATMOS)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Dune - Duna: Parte Três",
-    "start": "2027-01-03",
-    "url": "https://cinecartaz.publico.pt/filme/dune-duna-parte-dois-416215",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/825125?tp=KM",
-      "display_time": "13:10, 16:40, 20:20, 23:40 (ATMOS)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Dune - Duna: Parte Três",
-    "start": "2027-01-04",
-    "url": "https://cinecartaz.publico.pt/filme/dune-duna-parte-dois-416215",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/825125?tp=KM",
-      "display_time": "13:10, 16:40, 20:20, 23:40 (ATMOS)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Dune - Duna: Parte Três",
-    "start": "2027-01-05",
-    "url": "https://cinecartaz.publico.pt/filme/dune-duna-parte-dois-416215",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/825125?tp=KM",
-      "display_time": "13:10, 16:40, 20:20, 23:40 (ATMOS)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Dune - Duna: Parte Três",
-    "start": "2027-01-06",
-    "url": "https://cinecartaz.publico.pt/filme/dune-duna-parte-dois-416215",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/825125?tp=KM",
-      "display_time": "13:10, 16:40, 20:20, 23:40 (ATMOS)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Dune - Duna: Parte Três",
-    "start": "2026-12-31",
-    "url": "https://cinecartaz.publico.pt/filme/dune-duna-parte-dois-416215",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/825125?tp=KM",
-      "display_time": "13:10 (ATMOS)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Vingadores: Doomsday",
-    "start": "2027-01-04",
-    "url": "https://cinecartaz.publico.pt/filme/vingadores-doomsday-416214",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/825059?tp=KM",
-      "display_time": "14:50, 18:30, 22:00, 23:30 | 13:30, 17:10, 20:50 (ATMOS)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Vingadores: Doomsday",
-    "start": "2027-01-06",
-    "url": "https://cinecartaz.publico.pt/filme/vingadores-doomsday-416214",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/825059?tp=KM",
-      "display_time": "14:50, 18:30, 22:00, 23:30 | 13:30, 17:10, 20:50 (ATMOS)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Vingadores: Doomsday",
-    "start": "2026-12-31",
-    "url": "https://cinecartaz.publico.pt/filme/vingadores-doomsday-416214",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/825059?tp=KM",
-      "display_time": "14:50 | 13:30 (ATMOS)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Vingadores: Doomsday",
-    "start": "2027-01-02",
-    "url": "https://cinecartaz.publico.pt/filme/vingadores-doomsday-416214",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/825059?tp=KM",
-      "display_time": "11:10, 14:50, 18:30, 22:00, 23:30 | 13:30, 17:10, 20:50 (ATMOS)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Vingadores: Doomsday",
-    "start": "2027-01-03",
-    "url": "https://cinecartaz.publico.pt/filme/vingadores-doomsday-416214",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/825059?tp=KM",
-      "display_time": "11:10, 14:50, 18:30, 22:00, 23:30 | 13:30, 17:10, 20:50 (ATMOS)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Hexe - O Reino da Magia",
-    "start": "2027-01-04",
-    "url": "https://cinecartaz.publico.pt/filme/hexe-reino-magia-416189",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824797?tp=KM",
-      "display_time": "13:40, 16:25, 19:10 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Hexe - O Reino da Magia",
-    "start": "2027-01-06",
-    "url": "https://cinecartaz.publico.pt/filme/hexe-reino-magia-416189",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824797?tp=KM",
-      "display_time": "13:40, 16:25, 19:10 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Hexe - O Reino da Magia",
-    "start": "2026-12-31",
-    "url": "https://cinecartaz.publico.pt/filme/hexe-reino-magia-416189",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824797?tp=KM",
-      "display_time": "13:40, 16:25 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Hexe - O Reino da Magia",
-    "start": "2027-01-02",
-    "url": "https://cinecartaz.publico.pt/filme/hexe-reino-magia-416189",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824797?tp=KM",
-      "display_time": "10:40, 13:40, 16:25, 19:10 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Hexe - O Reino da Magia",
-    "start": "2027-01-03",
-    "url": "https://cinecartaz.publico.pt/filme/hexe-reino-magia-416189",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824797?tp=KM",
-      "display_time": "10:40, 13:40, 16:25, 19:10 (VP)",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Os Novos Sogros do Pior",
-    "start": "2027-01-02",
-    "url": "https://cinecartaz.publico.pt/filme/novos-sogros-pior-416192",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824920?tp=KM",
-      "display_time": "21:00, 00:10",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Os Novos Sogros do Pior",
-    "start": "2027-01-03",
-    "url": "https://cinecartaz.publico.pt/filme/novos-sogros-pior-416192",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824920?tp=KM",
-      "display_time": "21:00, 00:10",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Os Novos Sogros do Pior",
-    "start": "2027-01-04",
-    "url": "https://cinecartaz.publico.pt/filme/novos-sogros-pior-416192",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824920?tp=KM",
-      "display_time": "21:00, 00:10",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "Os Novos Sogros do Pior",
-    "start": "2027-01-06",
-    "url": "https://cinecartaz.publico.pt/filme/novos-sogros-pior-416192",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824920?tp=KM",
-      "display_time": "21:00, 00:10",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "The Hunger Games: Amanhecer na Ceifa",
-    "start": "2027-01-02",
-    "url": "https://cinecartaz.publico.pt/filme/the-hunger-games-amanhecer-ceifa-416111",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824766?tp=KM",
-      "display_time": "22:20",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "The Hunger Games: Amanhecer na Ceifa",
-    "start": "2027-01-03",
-    "url": "https://cinecartaz.publico.pt/filme/the-hunger-games-amanhecer-ceifa-416111",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824766?tp=KM",
-      "display_time": "22:20",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "The Hunger Games: Amanhecer na Ceifa",
-    "start": "2027-01-04",
-    "url": "https://cinecartaz.publico.pt/filme/the-hunger-games-amanhecer-ceifa-416111",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824766?tp=KM",
-      "display_time": "22:20",
-      "source": "cinema",
-      "category": "Cinema",
-      "category_normalized": "cinema"
-    }
-  },
-  {
-    "title": "The Hunger Games: Amanhecer na Ceifa",
-    "start": "2027-01-06",
-    "url": "https://cinecartaz.publico.pt/filme/the-hunger-games-amanhecer-ceifa-416111",
-    "source": "cinema",
-    "extendedProps": {
-      "image": "https://imagens.publicocdn.com/imagens.aspx/824766?tp=KM",
-      "display_time": "22:20",
+      "image": "https://imagens.publicocdn.com/imagens.aspx/785278?tp=KM",
+      "display_time": "21:20",
       "source": "cinema",
       "category": "Cinema",
       "category_normalized": "cinema"
@@ -1414,7 +951,7 @@
   },
   {
     "title": "Novelaço",
-    "start": "2026-02-12T21:30:00",
+    "start": "2027-02-12T21:30:00",
     "url": "https://www.23milhas.pt/evento/2027-novelaco/",
     "source": "23milhas",
     "extendedProps": {
@@ -1429,7 +966,7 @@
   },
   {
     "title": "Capitão Fausto Têm os Dias Contados - 10 anos",
-    "start": "2026-02-20T21:30:00",
+    "start": "2027-02-20T21:30:00",
     "url": "https://www.23milhas.pt/evento/2027-capitao-fausto-tem-os-dias-contados/",
     "source": "23milhas",
     "extendedProps": {
@@ -1444,7 +981,7 @@
   },
   {
     "title": "Celebração",
-    "start": "2026-02-27T21:30:00",
+    "start": "2027-02-27T21:30:00",
     "url": "https://www.23milhas.pt/evento/2027-celebracao/",
     "source": "23milhas",
     "extendedProps": {
@@ -1459,7 +996,7 @@
   },
   {
     "title": "Salvador Sobral",
-    "start": "2026-03-05T21:30:00",
+    "start": "2027-03-05T21:30:00",
     "url": "https://www.23milhas.pt/evento/2027-salvador-sobral/",
     "source": "23milhas",
     "extendedProps": {
@@ -1474,7 +1011,7 @@
   },
   {
     "title": "O Mundo Mágico do Tudo Bem",
-    "start": "2026-03-20T21:30:00",
+    "start": "2027-03-20T21:30:00",
     "url": "https://www.23milhas.pt/evento/2027-o-mundo-magico-do-tudo-bem/",
     "source": "23milhas",
     "extendedProps": {
@@ -1489,7 +1026,7 @@
   },
   {
     "title": "Clube dos Poetas Mortos",
-    "start": "2026-04-09T21:30:00",
+    "start": "2027-04-09T21:30:00",
     "url": "https://www.23milhas.pt/evento/2027-clube-dos-poetas-mortos/",
     "source": "23milhas",
     "extendedProps": {
@@ -1504,7 +1041,7 @@
   },
   {
     "title": "Tiago Bettencourt - 25 anos",
-    "start": "2026-04-23T21:30:00",
+    "start": "2027-04-23T21:30:00",
     "url": "https://www.23milhas.pt/evento/2027-tiago-bettencourt-25-anos-de-carreira/",
     "source": "23milhas",
     "extendedProps": {
