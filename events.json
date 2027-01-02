@@ -1,21 +1,6 @@
 [
   {
     "title": "Concerto de Ano Novo",
-    "start": "2027-01-01T18:00:00",
-    "url": "https://www.teatroaveirense.pt/pt/evento/concerto-de-ano-novo/",
-    "source": "teatro",
-    "extendedProps": {
-      "umbrella": "Com Sílvia Sequeira e Pedro Rodrigues / Henrique Constância, Direção Musical",
-      "image": "https://www.teatroaveirense.pt/imagens/eventos/concerto-de-ano-novo-com-silvia-sequeira-e-pedro-rodrigues-henrique-constancia-direcao-musical_img6b29035049329.jpg",
-      "source": "teatro",
-      "description": "[ESGOTADO]A Orquestra das Beiras dá as boas-vindas ao novo ano com um concerto festivo, repleto de elegância, brilho e boa disposição.",
-      "category": "Música",
-      "category_normalized": "música",
-      "display_time": "18:00"
-    }
-  },
-  {
-    "title": "Concerto de Ano Novo",
     "start": "2027-01-02T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/concerto-de-ano-novo/",
     "source": "teatro",
@@ -46,7 +31,7 @@
   },
   {
     "title": "Além do Horizonte - A Travessia",
-    "start": "2027-01-12",
+    "start": "2027-01-12T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/alem-do-horizonte-a-travessia/",
     "source": "teatro",
     "extendedProps": {
@@ -56,7 +41,7 @@
       "description": "Um filme de Fernando Vendrell.",
       "category": "Cinema",
       "category_normalized": "cinema",
-      "display_time": "Todo o dia"
+      "display_time": "21:30"
     }
   },
   {
@@ -136,7 +121,7 @@
   },
   {
     "title": "Clareira",
-    "start": "2027-01-01",
+    "start": "2027-01-23T15:00:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/clareira/",
     "source": "teatro",
     "extendedProps": {
@@ -146,12 +131,57 @@
       "description": "Projeto de comunidade que parte da poesia para criar um espaço de pesquisa, experimentação e criação.",
       "category": "Poesia",
       "category_normalized": "outros",
-      "display_time": "Todo o dia"
+      "display_time": "15:00"
+    }
+  },
+  {
+    "title": "Clareira",
+    "start": "2027-02-20T15:00:00",
+    "url": "https://www.teatroaveirense.pt/pt/evento/clareira/",
+    "source": "teatro",
+    "extendedProps": {
+      "umbrella": "Pedro Lamares",
+      "image": "https://www.teatroaveirense.pt/imagens/eventos/clareira-pedro-lameiro_img6b2161b30a134.jpg",
+      "source": "teatro",
+      "description": "Projeto de comunidade que parte da poesia para criar um espaço de pesquisa, experimentação e criação.",
+      "category": "Poesia",
+      "category_normalized": "outros",
+      "display_time": "15:00"
+    }
+  },
+  {
+    "title": "Clareira",
+    "start": "2027-03-06T15:00:00",
+    "url": "https://www.teatroaveirense.pt/pt/evento/clareira/",
+    "source": "teatro",
+    "extendedProps": {
+      "umbrella": "Pedro Lamares",
+      "image": "https://www.teatroaveirense.pt/imagens/eventos/clareira-pedro-lameiro_img6b2161b30a134.jpg",
+      "source": "teatro",
+      "description": "Projeto de comunidade que parte da poesia para criar um espaço de pesquisa, experimentação e criação.",
+      "category": "Poesia",
+      "category_normalized": "outros",
+      "display_time": "15:00"
+    }
+  },
+  {
+    "title": "Clareira",
+    "start": "2027-04-17T15:00:00",
+    "url": "https://www.teatroaveirense.pt/pt/evento/clareira/",
+    "source": "teatro",
+    "extendedProps": {
+      "umbrella": "Pedro Lamares",
+      "image": "https://www.teatroaveirense.pt/imagens/eventos/clareira-pedro-lameiro_img6b2161b30a134.jpg",
+      "source": "teatro",
+      "description": "Projeto de comunidade que parte da poesia para criar um espaço de pesquisa, experimentação e criação.",
+      "category": "Poesia",
+      "category_normalized": "outros",
+      "display_time": "15:00"
     }
   },
   {
     "title": "Minotauro",
-    "start": "2027-01-26T21:30:00",
+    "start": "2027-01-26",
     "url": "https://www.teatroaveirense.pt/pt/evento/minotauro/",
     "source": "teatro",
     "extendedProps": {
@@ -161,7 +191,7 @@
       "description": "Um filme de Andrey Zvyagintsev.",
       "category": "Cinema",
       "category_normalized": "cinema",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
@@ -241,7 +271,7 @@
   },
   {
     "title": "Música na Escola 2027",
-    "start": "2027-02-07",
+    "start": "2027-02-07T16:00:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/musica-na-escola-2027/",
     "source": "teatro",
     "extendedProps": {
@@ -251,12 +281,12 @@
       "description": "Na edição de 2027 a Orquestra das Beiras apresenta “Pedro e o Lobo”, de Sergei Prokofiev.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "Todo o dia"
+      "display_time": "16:00"
     }
   },
   {
     "title": "Picas",
-    "start": "2027-02-11",
+    "start": "2027-02-11T22:00:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/picas/",
     "source": "teatro",
     "extendedProps": {
@@ -266,12 +296,12 @@
       "description": "Com formação em Jazz pelo Hot Clube de Portugal, Picas tem vindo a construir uma identidade própria no universo indie pop.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "Todo o dia"
+      "display_time": "22:00"
     }
   },
   {
     "title": "Cucu!",
-    "start": "2027-02-13",
+    "start": "2027-02-13T16:00:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/cucu/",
     "source": "teatro",
     "extendedProps": {
@@ -281,7 +311,22 @@
       "description": "Visita-guiada lúdica e encenada ao Teatro Aveirense destinada a todos os públicos.",
       "category": "Visita Encenada",
       "category_normalized": "outros",
-      "display_time": "Todo o dia"
+      "display_time": "16:00"
+    }
+  },
+  {
+    "title": "Cucu!",
+    "start": "2027-02-14T11:00:00",
+    "url": "https://www.teatroaveirense.pt/pt/evento/cucu/",
+    "source": "teatro",
+    "extendedProps": {
+      "umbrella": "Ricardo Falcão",
+      "image": "https://www.teatroaveirense.pt/imagens/eventos/cucu-ricardo-falcao_img6b216381413ae.jpg",
+      "source": "teatro",
+      "description": "Visita-guiada lúdica e encenada ao Teatro Aveirense destinada a todos os públicos.",
+      "category": "Visita Encenada",
+      "category_normalized": "outros",
+      "display_time": "11:00"
     }
   },
   {
@@ -361,7 +406,7 @@
   },
   {
     "title": "FDS Fora de Série",
-    "start": "2027-02-25T21:30:00",
+    "start": "2027-02-25",
     "url": "https://www.teatroaveirense.pt/pt/evento/fds-fora-de-serie/",
     "source": "teatro",
     "extendedProps": {
@@ -371,7 +416,7 @@
       "description": "Um espetáculo a solo de Hélder Brandão Antunes que cruza música e humor, numa experiência original e irreverente.",
       "category": "Stand Up",
       "category_normalized": "outros",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
@@ -451,7 +496,7 @@
   },
   {
     "title": "Mães Solteiras",
-    "start": "2027-03-11",
+    "start": "2027-03-11T22:00:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/maes-solteiras/",
     "source": "teatro",
     "extendedProps": {
@@ -461,12 +506,12 @@
       "description": "Mães Solteiras apresentam o seu segundo álbum \"Puxa-Vida\", entre o punk e o hardcore.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "Todo o dia"
+      "display_time": "22:00"
     }
   },
   {
     "title": "João Barreto Trio",
-    "start": "2027-03-17",
+    "start": "2027-03-17T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/joao-barreto-trio/",
     "source": "teatro",
     "extendedProps": {
@@ -476,12 +521,12 @@
       "description": "O jovem pianista e compositor João Berreto apresenta o seu álbum de estreia Travessia, com Duarte Júlio no contrabaixo e João Araújo na bateria.",
       "category": "Música",
       "category_normalized": "música",
-      "display_time": "Todo o dia"
+      "display_time": "21:30"
     }
   },
   {
     "title": "Mulheres com H Grande",
-    "start": "2027-03-18",
+    "start": "2027-03-18T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/mulheres-com-h-grande/",
     "source": "teatro",
     "extendedProps": {
@@ -491,7 +536,7 @@
       "description": "Um espetáculo de Michelle Cascais, Bruna Cunha e Beatriz Magano que coloca as relações humanas, as expectativas, os desafios e as contradições do quotidiano no centro da conversa.",
       "category": "Stand Up",
       "category_normalized": "outros",
-      "display_time": "Todo o dia"
+      "display_time": "21:30"
     }
   },
   {
@@ -511,7 +556,7 @@
   },
   {
     "title": "Dêem-me um Príncipe!",
-    "start": "2027-03-20",
+    "start": "2027-03-20T16:00:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/deem-me-um-principe/",
     "source": "teatro",
     "extendedProps": {
@@ -521,7 +566,7 @@
       "description": "[ESTREIA]Inspirado n’O Príncipe Nabo de Ilse Losa, Dêem-me um Príncipe! divaga sobre os absurdos da procura pelo par amoroso perfeito nos dias contemporâneos e as desilusões que daí advêm.",
       "category": "Multidisciplinar",
       "category_normalized": "outros",
-      "display_time": "Todo o dia"
+      "display_time": "16:00"
     }
   },
   {
@@ -676,7 +721,7 @@
   },
   {
     "title": "Entre outras coisas, a pereira e o real",
-    "start": "2027-04-09T21:30:00",
+    "start": "2027-04-09",
     "url": "https://www.teatroaveirense.pt/pt/evento/entre-outras-coisas-a-pereira-e-o-real/",
     "source": "teatro",
     "extendedProps": {
@@ -686,7 +731,7 @@
       "description": "A partir dos olhares e das propostas de um conjunto de pessoas de origens, idades e disciplinas diversas, Sílvia Real e Miguel Pereira apresentam a sua nova criação, com a urgência de dizer alguma coisa em palco.",
       "category": "Dança",
       "category_normalized": "dança",
-      "display_time": "21:30"
+      "display_time": "Todo o dia"
     }
   },
   {
@@ -721,7 +766,7 @@
   },
   {
     "title": "O mundo inteiro à espera",
-    "start": "2027-04-17",
+    "start": "2027-04-17T21:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/o-mundo-inteiro-a-espera/",
     "source": "teatro",
     "extendedProps": {
@@ -731,12 +776,12 @@
       "description": "A nova criação de Olga Roriz,O Mundo Inteiro à Espera, reflete sobre a aceleração do mundo contemporâneo, a solidão e a perda de empatia, propondo a pausa, o silêncio e a errância como formas de resistência.",
       "category": "Dança",
       "category_normalized": "dança",
-      "display_time": "Todo o dia"
+      "display_time": "21:30"
     }
   },
   {
     "title": "Precópio",
-    "start": "2027-04-20",
+    "start": "2027-04-20T10:30:00",
     "url": "https://www.teatroaveirense.pt/pt/evento/precopio-x-red-cloud-teatro-de-marionetas/",
     "source": "teatro",
     "extendedProps": {
@@ -746,7 +791,7 @@
       "description": "Sessão para público escolar.",
       "category": "Teatro de Marionetas",
       "category_normalized": "teatro",
-      "display_time": "Todo o dia"
+      "display_time": "10:30 / 14:30"
     }
   },
   {
